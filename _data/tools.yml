@@ -89,6 +89,10 @@
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/dWiNA/
       description: WS1S decision procedure based on non-deterministic automata.
       description_cs: Rozhodovací procedura pro WS1S založená na nedeterministických automatech.
+    - name: Z3-Noodler
+      url: https://github.com/VeriFIT/z3-noodler
+      description: SMT solver for string constraints based on finite automata, built on top of Z3. Winner of the string division of SMT-COMP 2024.
+      description_cs: SMT řešič řetězcových omezení založený na konečných automatech, postavený nad Z3. Vítěz divize řetězců v SMT-COMP 2024.
     - name: Sloth
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/sloth/
       description: Decision procedure for string constraints.

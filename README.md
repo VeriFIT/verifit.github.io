@@ -16,6 +16,7 @@ The site is in **English** (repository root, URLs `/…`) and **Czech**
 | Tools                        | `_data/tools.yml` (shared, `description_cs` for Czech) | |
 | Projects                     | `_data/projects.yml` (shared, optional `title_cs`) | |
 | Collaborators                | `_data/collaborators.yml` (shared, optional `name_cs`) | |
+| Awards                       | `_data/awards.yml` (shared, `award_cs`, `note_cs`, …; field list at the top of the file) | |
 | Menu, footer, UI texts       | `_data/i18n.yml`            | `_data/i18n.yml`               |
 | Contact e-mail               | `_config.yml`               |                                |
 | Look & feel                  | `assets/css/style.css`, `_layouts/`, `_includes/` | |

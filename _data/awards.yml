@@ -1,0 +1,363 @@
+# Awards of VeriFIT members, newest first.
+# Sources: the old group pages (fit.vut.cz/research/group/verifit/, verifit.webnode.cz/oceneni/)
+# and the FIT award database (https://www.fit.vut.cz/research/awards/<year>/).
+#
+# Fields (all optional except year, type, award):
+#   year        year of the award
+#   type        paper | competition | thesis | prize   (used for filtering and colours)
+#   award       name of the award (English)
+#   award_cs    name of the award in Czech (falls back to award)
+#   venue       conference / competition, e.g. "CADE-27", "SV-COMP'24"
+#   url         link for the award or venue (results page, award record, ...)
+#   paper       title of the awarded paper (or thesis)
+#   paper_cs    Czech title (theses only; falls back to paper)
+#   doi         link to the paper
+#   tools       list of tool names; names that appear in _data/tools.yml are linked
+#   people      authors / recipients as plain text
+#   medals      { gold: N, silver: N, bronze: N }
+#   wins        list of competition categories won
+#   note        extra sentence (English);  note_cs: the same in Czech
+
+- year: 2025
+  type: paper
+  award: Best Student Paper Award
+  award_cs: Cena za nejlepší studentský článek
+  venue: AAMAS 2025
+  paper: Decentralized Planning Using Probabilistic Hyperproperties
+  people: F. Macák, R. Andriushchenko, M. Češka, et al.
+  url: https://www.fit.vut.cz/research/award/326/
+
+- year: 2024
+  type: competition
+  award: Winner of the string division
+  award_cs: Vítěz divize řetězců
+  venue: SMT-COMP 2024
+  url: https://smt-comp.github.io/2024/results/qf_strings-single-query
+  tools: [Z3-Noodler]
+  note: Z3-Noodler won the QF_Strings division (single-query track) in all categories.
+  note_cs: Z3-Noodler zvítězil v divizi QF_Strings (single-query track) ve všech kategoriích.
+
+- year: 2024
+  type: competition
+  award: Medals
+  award_cs: Medaile
+  venue: SV-COMP'24
+  url: https://sv-comp.sosy-lab.org/2024/
+  tools: [2LS]
+  people: V. Malík, F. Nečas, T. Vojnar (2LS is primarily developed by DiffBlue)
+  medals: { gold: 1, bronze: 1 }
+
+- year: 2023
+  type: paper
+  award: Distinguished Paper Award
+  venue: OOPSLA'23
+  paper: Solving String Constraints with Lengths by Stabilization
+  people: Y.-F. Chen, D. Chocholatý, V. Havlena, L. Holík, O. Lengál, J. Síč
+  url: https://www.fit.vut.cz/research/award/307/
+
+- year: 2023
+  type: paper
+  award: Distinguished Paper Award
+  venue: PLDI'23
+  paper: An Automata-Based Framework for Verification and Bug Hunting in Quantum Circuits
+  people: Y.-F. Chen, K.-M. Chung, O. Lengál, J.-A. Lin, W.-L. Tsai, D.-D. Yen
+  url: https://www.fit.vut.cz/research/award/304/
+
+- year: 2023
+  type: paper
+  award: Best Paper Award
+  award_cs: Cena za nejlepší článek
+  venue: FM'23
+  paper: Word Equations in Synergy with Regular Constraints
+  doi: https://doi.org/10.1007/978-3-031-27481-7_23
+  people: F. Blahoudek, Y.-F. Chen, D. Chocholatý, V. Havlena, L. Holík, O. Lengál, J. Síč
+
+- year: 2023
+  type: thesis
+  award: Outstanding Undergraduate Thesis Award
+  venue: Vienna Center for Logic and Algorithms (VCLA)
+  people: B. Šmahlíková
+  note: International award for the best undergraduate thesis in formal methods.
+  note_cs: Mezinárodní ocenění pro nejlepší bakalářskou práci v oblasti formálních metod.
+  url: https://www.fit.vut.cz/research/award/303/
+
+- year: 2023
+  type: prize
+  award: Award of the Czech Government for a Gifted Student
+  award_cs: Cena vlády ČR pro nadané studenty
+  people: B. Šmahlíková
+  note: For her contribution to algorithms for complementation of ω-automata.
+  note_cs: Za příspěvek k algoritmům pro komplementaci ω-automatů.
+  url: https://www.fit.vut.cz/research/award/302/
+
+- year: 2022
+  type: prize
+  award: Joseph Fourier Award (3rd prize)
+  award_cs: Cena Josepha Fouriera (3. místo)
+  people: V. Havlena
+  note: Award for young researchers in computer science.
+  note_cs: Ocenění pro mladé výzkumníky v oblasti informatiky.
+  url: https://www.fit.vut.cz/research/award/297/
+
+- year: 2021
+  type: competition
+  award: Medals
+  award_cs: Medaile
+  venue: SV-COMP'21
+  url: https://sv-comp.sosy-lab.org/2021/
+  tools: [2LS]
+  people: V. Malík, T. Vojnar (2LS is primarily developed by DiffBlue)
+  medals: { gold: 2, bronze: 1 }
+
+- year: 2021
+  type: prize
+  award: Josef Hlávka Prize
+  award_cs: Cena Josefa Hlávky
+  people: V. Havlena
+  url: https://www.fit.vut.cz/research/award/296/
+
+- year: 2020
+  type: competition
+  award: Medals
+  award_cs: Medaile
+  venue: SV-COMP'20
+  url: https://sv-comp.sosy-lab.org/2020/
+  tools: [Predator, 2LS]
+  people: P. Peringer, V. Šoková, T. Vojnar (Predator); V. Malík, T. Vojnar (2LS)
+  medals: { gold: 1, bronze: 1 }
+  note: >-
+    In addition, the Symbiotic analyser (FI MU) combined with Predator
+    (V. Šoková, M. Hruška, T. Vojnar) won one gold and two silver medals.
+  note_cs: >-
+    Analyzátor Symbiotic (FI MU) v kombinaci s nástrojem Predator
+    (V. Šoková, M. Hruška, T. Vojnar) navíc získal jednu zlatou a dvě stříbrné medaile.
+
+- year: 2019
+  type: paper
+  award: Best Paper Award
+  award_cs: Cena za nejlepší článek
+  venue: ATVA 2019
+  paper: Chain-Free String Constraints
+  doi: https://doi.org/10.1007/978-3-030-31784-3_16
+  people: P.A. Abdulla, M.F. Atig, B.P. Diep, L. Holík, P. Janků
+
+- year: 2019
+  type: paper
+  award: Best Paper Award
+  award_cs: Cena za nejlepší článek
+  venue: CADE-27
+  paper: Automata Terms in a Lazy WSkS Decision Procedure
+  doi: https://doi.org/10.1007/978-3-030-29436-6_18
+  people: V. Havlena, L. Holík, O. Lengál, T. Vojnar
+
+- year: 2019
+  type: competition
+  award: Medals
+  award_cs: Medaile
+  venue: SV-COMP'19
+  url: https://sv-comp.sosy-lab.org/2019/
+  tools: [Predator, 2LS]
+  people: M. Kotoun, P. Peringer, V. Šoková, T. Vojnar (Predator); V. Malík, T. Vojnar (2LS)
+  medals: { silver: 1 }
+  wins: [MemSafety-Heap, MemSafety-LinkedLists]
+
+- year: 2018
+  type: paper
+  award: Best Tool Demo Award
+  award_cs: Cena za nejlepší demonstraci nástroje
+  venue: ISSTA'18
+  tools: [ANaConDA]
+  note: Awarded to the paper about the ANaConDA analyser.
+  note_cs: Ocenění získal článek o analyzátoru ANaConDA.
+
+- year: 2018
+  type: competition
+  award: Bronze medal, Human-Competitive Awards (Humies)
+  award_cs: Bronzová medaile, Human-Competitive Awards (Humies)
+  venue: GECCO 2018
+  paper: "Approximating Complex Arithmetic Circuits with Formal Error Guarantees: 32-bit Multipliers Accomplished"
+  doi: https://doi.org/10.1109/ICCAD.2017.8203807
+  people: M. Češka, J. Matyáš, V. Mrázek, L. Sekanina, Z. Vašíček, T. Vojnar (with ehw@FIT)
+  medals: { bronze: 1 }
+
+- year: 2018
+  type: competition
+  award: Medals
+  award_cs: Medaile
+  venue: SV-COMP'18
+  url: https://sv-comp.sosy-lab.org/2018/
+  tools: [Predator, Forester]
+  people: M. Kotoun, P. Peringer, V. Šoková, T. Vojnar (Predator); L. Holík, M. Hruška, O. Lengál, A. Rogalewicz, J. Šimáček, T. Vojnar (Forester)
+  medals: { silver: 1 }
+  wins: [ReachSafety-Heap, MemSafety-Heap]
+
+- year: 2017
+  type: competition
+  award: Medals
+  award_cs: Medaile
+  venue: SV-COMP'17
+  url: https://sv-comp.sosy-lab.org/2017/
+  tools: [Predator, Forester]
+  people: M. Kotoun, P. Peringer, V. Šoková, T. Vojnar (Predator); L. Holík, M. Hruška, O. Lengál, A. Rogalewicz, J. Šimáček, T. Vojnar (Forester)
+  medals: { gold: 1 }
+
+- year: 2017
+  type: thesis
+  award: 1st place, ACM IT SPY
+  award_cs: 1. místo v soutěži ACM IT SPY
+  paper: Employing Approximate Equivalence for Design of Approximate Circuits
+  paper_cs: Využití přibližné ekvivalence při návrhu přibližných obvodů
+  people: J. Matyáš (supervisor M. Češka jr.; with ehw@FIT)
+  note: Competition for the best Master's theses in computer science in Czechia and Slovakia.
+  note_cs: Soutěž o nejlepší diplomové práce v informatice v Česku a na Slovensku.
+
+- year: 2017
+  type: prize
+  award: Brno PhD Talent scholarship (JCMM)
+  award_cs: Stipendium Brno PhD Talent (JCMM)
+  people: V. Malík, J. Matyáš
+
+- year: 2016
+  type: thesis
+  award: Antonín Svoboda Award for the best dissertation of 2015
+  award_cs: Cena Antonína Svobody za nejlepší disertační práci roku 2015
+  people: O. Lengál
+  note: Awarded by the Czech Society for Cybernetics and Informatics.
+  note_cs: Uděluje Česká společnost pro kybernetiku a informatiku.
+
+- year: 2016
+  type: competition
+  award: Medals
+  award_cs: Medaile
+  venue: SV-COMP'16
+  url: https://sv-comp.sosy-lab.org/2016/
+  tools: [Predator, Forester]
+  people: M. Kotoun, P. Peringer, V. Šoková, T. Vojnar (Predator); L. Holík, M. Hruška, O. Lengál, A. Rogalewicz, J. Šimáček, T. Vojnar (Forester)
+  medals: { gold: 1 }
+
+- year: 2015
+  type: competition
+  award: Medals
+  award_cs: Medaile
+  venue: SV-COMP'15
+  url: https://sv-comp.sosy-lab.org/2015/
+  tools: [Predator, Forester]
+  people: P. Müller, P. Peringer, T. Vojnar (Predator); L. Holík, M. Hruška, O. Lengál, A. Rogalewicz, J. Šimáček, T. Vojnar (Forester)
+  medals: { gold: 1, silver: 1 }
+
+- year: 2014
+  type: competition
+  award: Kurt Gödel Medal, FLoC Olympic Games
+  award_cs: Medaile Kurta Gödela, FLoC Olympic Games
+  venue: FLoC 2014
+  tools: [Predator]
+  note: For its successes in three consecutive years of SV-COMP.
+  note_cs: Za úspěchy ve třech po sobě jdoucích ročnících soutěže SV-COMP.
+
+- year: 2014
+  type: competition
+  award: Medals
+  award_cs: Medaile
+  venue: SL-COMP'14
+  tools: [SPEN, SLIDE]
+  people: C. Enea, O. Lengál, M. Sighireanu, T. Vojnar (SPEN); R. Iosif, A. Rogalewicz, T. Vojnar (SLIDE)
+  medals: { gold: 1, silver: 3 }
+  note: First international competition of separation logic decision procedures.
+  note_cs: První mezinárodní soutěž rozhodovacích procedur pro separační logiku.
+
+- year: 2014
+  type: competition
+  award: Medals
+  award_cs: Medaile
+  venue: SV-COMP'14
+  url: https://sv-comp.sosy-lab.org/2014/
+  tools: [Predator, CPAlien]
+  people: K. Dudka, P. Peringer, T. Vojnar (Predator); P. Müller, T. Vojnar (CPAlien)
+  medals: { silver: 1, bronze: 1 }
+
+- year: 2013
+  type: paper
+  award: Best Paper Award
+  award_cs: Cena za nejlepší článek
+  venue: CADE-24
+  paper: The Tree Width of Separation Logic with Recursive Definitions
+  doi: https://arxiv.org/abs/1301.5139
+  people: R. Iosif, A. Rogalewicz, J. Šimáček
+
+- year: 2013
+  type: paper
+  award: EASST Best Software Science Paper Award
+  venue: ETAPS'13
+  paper: An Integrated Specification and Verification Technique for Highly Concurrent Data Structures
+  doi: https://doi.org/10.1007/978-3-642-36742-7_23
+  people: P.A. Abdulla, F. Haziza, L. Holík, B. Jonsson, A. Rezine
+
+- year: 2013
+  type: competition
+  award: Category wins
+  award_cs: Vítězství v kategoriích
+  venue: SV-COMP'13
+  url: https://sv-comp.sosy-lab.org/2013/
+  tools: [Predator]
+  people: K. Dudka, P. Müller, P. Peringer, T. Vojnar
+  wins: [MemorySafety, HeapManipulation, FeatureChecks]
+
+- year: 2012
+  type: paper
+  award: Best Tool Paper Award
+  award_cs: Cena za nejlepší článek o nástroji
+  venue: RV'12
+  paper: "ANaConDA: A Framework for Analysing Multi-threaded C/C++ Programs on the Binary Level"
+  doi: https://doi.org/10.1007/978-3-642-35632-2_5
+  people: J. Fiedor, T. Vojnar
+
+- year: 2012
+  type: competition
+  award: Category win
+  award_cs: Vítězství v kategorii
+  venue: SV-COMP'12
+  url: https://sv-comp.sosy-lab.org/2012/
+  tools: [Predator]
+  people: K. Dudka, P. Müller, P. Peringer, T. Vojnar
+  note: Predator won one category and came second in the DeviceDrivers category.
+  note_cs: Predator zvítězil v jedné kategorii a v kategorii DeviceDrivers skončil druhý.
+
+- year: 2012
+  type: prize
+  award: Joseph Fourier Prize in computer science
+  award_cs: Cena Josepha Fouriera v oblasti informatiky
+  people: F. Konečný
+  url: https://www.fit.vut.cz/research/award/131/
+
+- year: 2010
+  type: paper
+  award: EATCS Best Theory Paper Award
+  venue: ETAPS'10
+  paper: "When Simulation Meets Antichains: On Checking Language Inclusion of NFAs"
+  doi: https://doi.org/10.1007/978-3-642-12002-2_14
+  people: P.A. Abdulla, Y.-F. Chen, L. Holík, R. Mayr, T. Vojnar
+
+- year: 2010
+  type: thesis
+  award: Master's Thesis of the Year (1st place in category)
+  award_cs: Diplomová práce roku (1. místo v kategorii)
+  paper: Efficient Library for Finite Tree Automata
+  paper_cs: Efektivní knihovna pro práci s konečnými stromovými automaty
+  people: O. Lengál
+
+- year: 2008
+  type: paper
+  award: Best Paper Award
+  award_cs: Cena za nejlepší článek
+  venue: CIAA'08
+  paper: Composed Bisimulation for Tree Automata
+  doi: https://doi.org/10.1007/978-3-540-70844-5_22
+  people: P.A. Abdulla, A. Bouajjani, L. Holík, L. Kaati, T. Vojnar
+
+- year: 2008
+  type: thesis
+  award: 1st place, AFCEA student competition
+  award_cs: 1. místo ve studentské soutěži AFCEA
+  paper: Dynamic Detection and Healing of Data Races in Java
+  paper_cs: Dynamická detekce a léčení časově závislých chyb nad daty v prostředí Java
+  people: Z. Letko
