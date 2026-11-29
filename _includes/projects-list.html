@@ -1,5 +1,6 @@
 {% assign t = site.data.i18n[page.lang] %}
 {% capture tkey %}title_{{ page.lang }}{% endcapture %}
+{% capture fkey %}funder_{{ page.lang }}{% endcapture %}
 {% assign ongoing = site.data.projects | where: "ongoing", true %}
 {% assign past = site.data.projects | where_exp: "p", "p.ongoing != true" %}
 
@@ -10,7 +11,8 @@
   <div class="card">
     <span class="tag">{{ p.from }}{% if p.to != p.from %}–{{ p.to }}{% endif %}</span>
     <h3><a href="{{ p.url }}">{{ p[tkey] | default: p.title }}</a></h3>
-    <p>{{ p.funder }}{% if p.id %} · {{ p.id }}{% endif %}</p>
+    {% assign funder = p[fkey] | default: p.funder %}
+    <p>{{ funder }}{% if funder and p.id %} · {% endif %}{{ p.id }}</p>
   </div>
 {% endfor %}
 </div>
@@ -25,7 +27,8 @@
     <tr>
       <td>{{ p.from }}{% if p.to != p.from %}–{{ p.to }}{% endif %}</td>
       <td><a href="{{ p.url }}">{{ p[tkey] | default: p.title }}</a></td>
-      <td>{{ p.funder }}{% if p.id %}<br><small>{{ p.id }}</small>{% endif %}</td>
+      {% assign funder = p[fkey] | default: p.funder %}
+      <td>{{ funder }}{% if funder and p.id %}<br>{% endif %}{% if p.id %}<small>{{ p.id }}</small>{% endif %}</td>
     </tr>
   {% endfor %}
   </tbody>

@@ -27,7 +27,7 @@ en:
   years: Years
   project: Project
   funder: Funder
-  older_projects: Older projects are listed on the FIT group page.
+  older_projects: Projects are also listed on the FIT group page.
   fit_projects_url: https://www.fit.vut.cz/research/group/verifit/projects/
   menu: Menu
   theme:
@@ -61,7 +61,7 @@ cs:
   years: Roky
   project: Projekt
   funder: Poskytovatel
-  older_projects: Starší projekty najdete na stránce skupiny na FIT.
+  older_projects: Projekty jsou uvedeny také na stránce skupiny na FIT.
   fit_projects_url: https://www.fit.vut.cz/research/group/verifit/projects/.cs
   menu: Menu
   theme:
