@@ -1,0 +1,160 @@
+# Research projects. Newest first.
+# Fields: title, funder, id, from, to (years), url, ongoing (true/false)
+# Projects with "ongoing: true" are shown in a separate section at the top.
+
+- title: Advancing Automated Verification of Low-Level Programs through Separation Logic and Bi-Abduction
+  funder: MŠMT (AKTION Czech Republic – Austria)
+  id: 103p18
+  from: 2026
+  to: 2026
+  ongoing: true
+  url: https://www.fit.vut.cz/research/project/c38202/
+
+- title: Efficient Finite Automata for Automated Reasoning
+  funder: MŠMT (ERC CZ)
+  id: LL1908
+  from: 2020
+  to: 2024
+  url: https://www.fit.vut.cz/research/project/c31290/
+
+- title: Verification and Validation of Automated Systems' Safety and Security (VALU3S)
+  funder: EU Horizon 2020 (ECSEL)
+  id: 8A20009
+  from: 2020
+  to: 2023
+  url: https://www.fit.vut.cz/research/project/c31368/
+
+- title: Arrowhead Tools for Engineering of Digitalisation Solutions
+  funder: EU Horizon 2020 (ECSEL)
+  id: 8A19010
+  from: 2019
+  to: 2022
+  url: https://www.fit.vut.cz/research/project/c30251/
+
+- title: Automation of Formal Verification
+  funder: TAČR (EPSILON)
+  id: TH04010192
+  from: 2019
+  to: 2021
+  url: https://www.fit.vut.cz/research/project/c29833/
+
+- title: "AQUAS: Aggregated Quality Assurance for Systems"
+  funder: EU Horizon 2020 (ECSEL)
+  id: "737475"
+  from: 2017
+  to: 2020
+  url: https://www.fit.vut.cz/research/project/c28875/
+
+- title: "ROBUST: Verification and Bug Hunting for Advanced Software"
+  funder: GAČR
+  id: GA17-12465S
+  from: 2017
+  to: 2019
+  url: https://www.fit.vut.cz/research/project/c29594/
+
+- title: Efficient Automata Techniques for Formal Reasoning
+  funder: GAČR (Junior grant)
+  id: GJ16-24707Y
+  from: 2016
+  to: 2018
+  url: https://www.fit.vut.cz/research/project/c27443/
+
+- title: Relaxed Equivalence Checking for Approximate Computing
+  funder: GAČR
+  id: GA16-17538S
+  from: 2016
+  to: 2018
+  url: https://www.fit.vut.cz/research/project/c27442/
+
+- title: Runtime Verification beyond Monitoring (ARVI)
+  funder: EU COST
+  id: IC1402
+  from: 2014
+  to: 2018
+  url: https://www.fit.vut.cz/research/project/c26338/
+
+- title: Automatic Formal Analysis and Verification of Programs with Complex Unbounded Data and Control Structures
+  funder: GAČR
+  id: GA14-11384S
+  from: 2014
+  to: 2016
+  url: https://www.fit.vut.cz/research/project/c23775/
+
+- title: Automatic Analysis and Verification of Transactional Memories
+  funder: MŠMT (COST CZ)
+  id: LD14001
+  from: 2014
+  to: 2014
+  url: https://www.fit.vut.cz/research/project/c25506/
+
+- title: Intelligent Testing and Analysis of Concurrent Software
+  funder: MŠMT (KONTAKT II)
+  id: LH13265
+  from: 2013
+  to: 2015
+  url: https://www.fit.vut.cz/research/project/c23559/
+
+- title: Verification of Infinite State Systems Based on Finite Automata
+  funder: GAČR (Postdoc grant)
+  id: GP13-37876P
+  from: 2013
+  to: 2015
+  url: https://www.fit.vut.cz/research/project/c23942/
+
+- title: "Euro-TM: Transactional Memories: Foundations, Algorithms, Tools, and Applications"
+  funder: EU COST
+  id: IC1001
+  from: 2011
+  to: 2015
+  url: https://www.fit.vut.cz/research/project/c23952/
+
+- title: Automata and Logic for Symbolic Verification of Software
+  funder: MŠMT (KONTAKT)
+  id: MEB021023
+  from: 2010
+  to: 2011
+  url: https://www.fit.vut.cz/research/project/c20600/
+
+- title: Static and Dynamic Verification of Programs with Advanced Features of Concurrency and Unboundedness
+  funder: GAČR
+  id: GAP103/10/0306
+  from: 2010
+  to: 2013
+  url: https://www.fit.vut.cz/research/project/c20585/
+
+- title: Rich-Model Toolkit – An Infrastructure for Reliable Computer Systems
+  funder: EU COST
+  id: IC0901
+  from: 2009
+  to: 2013
+  url: https://www.fit.vut.cz/research/project/c20583/
+
+- title: Development of Techniques for Automatic Verification of Programs with Dynamic Data Structures
+  funder: GAČR (Postdoc grant)
+  id: GP201/09/P531
+  from: 2009
+  to: 2011
+  url: https://www.fit.vut.cz/research/project/c20053/
+
+- title: Advanced Formal Approaches in the Design and Verification of Computer-Based Systems
+  funder: GAČR
+  id: GA102/07/0322
+  from: 2007
+  to: 2009
+  url: https://www.fit.vut.cz/research/project/c17947/
+
+- title: Security-Oriented Research in Information Technology
+  funder: MŠMT (Research plan)
+  id: MSM0021630528
+  from: 2007
+  to: 2013
+  url: https://www.fit.vut.cz/research/project/c17953/
+
+- title: "SHADOWS: A Self-Healing Approach to Designing Complex Software Systems"
+  funder: EU FP6
+  from: 2006
+  to: 2009
+  url: https://www.fit.vut.cz/research/project/c18935/
+
+# Older projects (before 2006) are listed on the FIT page:
+# https://www.fit.vut.cz/research/group/verifit/projects/

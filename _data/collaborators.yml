@@ -1,0 +1,21 @@
+# Collaborating institutions. Fields: name, url (optional)
+
+- name: Department of Information Technology, Uppsala University, Sweden
+  url: https://www.it.uu.se/
+- name: Microsoft Research Redmond, USA
+- name: Institute of Information Science, Academia Sinica, Taiwan
+- name: Department of Computer Science, University of Oxford, UK
+- name: Software Modeling and Verification Group, RWTH Aachen, Germany
+- name: Institute of Theoretical Computer Science, TU Braunschweig, Germany
+- name: VERIMAG, Université Grenoble Alpes / CNRS, France
+- name: FORSYTE, Faculty of Informatics, TU Wien, Austria
+- name: Chair for Foundations of Software Reliability and Theoretical CS, TU Munich, Germany
+- name: Automated Reasoning Group, TU Kaiserslautern, Germany
+- name: IRIF, Université Paris Cité / CNRS, France
+- name: School of Informatics, University of Edinburgh, UK
+- name: D3S, Faculty of Mathematics and Physics, Charles University, Prague
+- name: Faculty of Informatics, Masaryk University, Brno
+  url: https://www.fi.muni.cz/
+- name: Red Hat Czech
+- name: Honeywell Aerospace, Brno
+- name: DiffBlue, Oxford, UK

@@ -1,0 +1,58 @@
+title: VeriFIT
+tagline: Automated Analysis and Verification
+description: >-
+  VeriFIT is a research group at the Faculty of Information Technology,
+  Brno University of Technology, working on automated analysis and
+  verification of computer systems.
+url: "https://verifit.github.io"
+baseurl: ""
+
+lang: en
+timezone: Europe/Prague
+
+# Contact shown in the footer
+address: >-
+  Faculty of Information Technology, Brno University of Technology<br>
+  Božetěchova 2, 612 00 Brno, Czech Republic
+email: vojnar@fit.vutbr.cz
+github: VeriFIT
+
+# Top navigation (order matters)
+nav:
+  - title: About
+    url: /
+  - title: Research
+    url: /research/
+  - title: People
+    url: /people/
+  - title: Tools
+    url: /tools/
+  - title: Projects
+    url: /projects/
+  - title: Publications
+    url: /publications/
+  - title: Awards
+    url: /awards/
+  - title: Join us
+    url: /join/
+
+# Only plugins whitelisted by GitHub Pages
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+markdown: kramdown
+permalink: /news/:year/:month/:title/
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

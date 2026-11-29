@@ -1,0 +1,106 @@
+# People of VeriFIT.
+# Each group is rendered as one section on the People page.
+# Fields: name (required), title (optional), url (optional), note (optional)
+# Moving someone to alumni = cut & paste their entry to the "Alumni" group.
+
+- group: Head of the group
+  members:
+    - name: Tomáš Vojnar
+      title: prof. Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/2491/
+
+- group: Faculty and researchers
+  members:
+    - name: Milan Češka
+      title: doc. RNDr., Ph.D.
+      url: https://www.fit.vut.cz/person/89912/
+    - name: Jan Fiedor
+      title: Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/84406/
+    - name: Tomáš Fiedor
+      title: Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/128840/
+    - name: Vojtěch Havlena
+      title: Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/155825/
+    - name: Lukáš Holík
+      title: doc. Mgr., Ph.D.
+      url: https://www.fit.vut.cz/person/103996/
+    - name: Lenka Holíková
+      title: Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/124425/
+    - name: Petr Janků
+      title: Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/128553/
+    - name: Bohuslav Křena
+      title: Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/3211/
+    - name: Ondřej Lengál
+      title: doc. Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/78581/
+    - name: Viktor Malík
+      title: Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/143967/
+    - name: Jiří Matyáš
+      title: Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/156051/
+    - name: Petr Peringer
+      title: Dr. Ing.
+      url: https://www.fit.vut.cz/person/2126/
+    - name: Adam Rogalewicz
+      title: doc. Mgr., Ph.D.
+      url: https://www.fit.vut.cz/person/52800/
+    - name: Aleš Smrčka
+      title: Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/16965/
+    - name: Veronika Šoková
+      title: Ing., Ph.D.
+      url: https://www.fit.vut.cz/person/143676/
+    - name: Pavol Vargovčík
+      title: Ing.
+      url: https://www.fit.vut.cz/person/158260/
+
+- group: Ph.D. students
+  members:
+    - name: Roman Andriushchenko
+      url: https://www.fit.vut.cz/person/178259/
+    - name: David Chocholatý
+      url: https://www.fit.vut.cz/person/222101/
+    - name: Tomáš Dacík
+      url: https://www.fit.vut.cz/person/204492/
+    - name: Michal Hečko
+      url: https://www.fit.vut.cz/person/221755/
+    - name: David Hudák
+      url: https://www.fit.vut.cz/person/221816/
+    - name: Tomáš Kocourek
+      url: https://www.fit.vut.cz/person/213471/
+    - name: David Kozák
+      url: https://www.fit.vut.cz/person/175135/
+    - name: Filip Macák
+      url: https://www.fit.vut.cz/person/213250/
+    - name: Jiří Pavela
+      url: https://www.fit.vut.cz/person/175179/
+    - name: Michal Rozsíval
+      url: https://www.fit.vut.cz/person/209461/
+    - name: Juraj Síč
+      url: https://www.fit.vut.cz/person/175126/
+    - name: Michal Šedý
+      url: https://www.fit.vut.cz/person/213579/
+    - name: Barbora Šmahlíková
+      url: https://www.fit.vut.cz/person/221664/
+
+- group: Alumni
+  members:
+    - name: Kamil Dudka
+      url: https://www.linkedin.com/in/kdudka
+    - name: Vendula Dudka
+      url: https://www.linkedin.com/in/vendula-dudka-0bb1ab42
+    - name: Pavel Erlebach
+    - name: Lukáš Charvát
+      url: https://www.linkedin.com/in/lukascharvat/
+    - name: Filip Konečný
+    - name: Michal Kotoun
+    - name: Petr Muller
+      url: https://www.linkedin.com/in/mullerpetr
+    - name: Jiří Šimáček
+    - name: Hana Šimková

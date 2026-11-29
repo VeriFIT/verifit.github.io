@@ -1,0 +1,95 @@
+# Software developed (or co-developed) by VeriFIT.
+# Each category is one section on the Tools page.
+# Fields: name, url, description, repo (optional, e.g. GitHub link)
+# NOTE: many URLs point to the old www.fit.vutbr.cz/research/groups/verifit/tools/
+# location -- please check they still work and update them.
+
+- category: Static analysis of programs
+  tools:
+    - name: Predator
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/predator/
+      description: Shape analysis of programs with dynamic linked data structures based on symbolic memory graphs.
+    - name: Forester
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/forester/
+      description: Analysis of programs with complex dynamic data structures based on forest (tree) automata.
+    - name: 2LS
+      url: https://github.com/diffblue/2ls
+      description: Static analyser developed with DiffBlue; VeriFIT contributes pointer and non-termination analysis.
+    - name: CPAlien
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/cpalien/
+      description: Symbolic memory graphs within configurable program analysis (CPAchecker).
+    - name: Ranger
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/ranger/
+      description: Resource-bound analysis of heap-manipulating programs (based on Forester and Loopus).
+    - name: Static analyser plugins
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/sa-plugins/
+      description: Plugins for Facebook Infer and Frama-C (deadlocks, atomicity of call sequences, complexity).
+    - name: Code Listener
+      description: Infrastructure for building static analysers on top of GCC.
+    - name: ARTMC
+      description: Abstract regular tree model checking of programs with complex pointer data structures.
+
+- category: Dynamic analysis and testing
+  tools:
+    - name: ANaConDA
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/anaconda/
+      description: Framework for dynamic analysis of concurrent C/C++ programs on the binary level.
+    - name: Perun
+      url: https://github.com/tfiedor/perun
+      description: Performance version system — dynamic performance analysis and detection of performance regressions.
+    - name: SearchBestie
+      description: Infrastructure for applying search-based techniques in program testing.
+    - name: DA-BMC
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/da-bmc/
+      description: Dynamic analysis of concurrent Java programs with replay in Java PathFinder.
+    - name: Java Race Detector & Healer
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/racedetect/
+      description: Run-time detection and automatic healing of data races in Java.
+    - name: MUSE
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/muse/
+      description: Model checking using symbolic execution.
+    - name: Benchmarks
+      url: https://www.fit.vutbr.cz/research/groups/verifit/benchmarks/
+      description: Collection of benchmarks for testing and dynamic analysis of concurrent programs.
+
+- category: Automata and decision procedures
+  tools:
+    - name: libVATA
+      url: https://github.com/ondrik/libvata/
+      description: Efficient library for non-deterministic (tree) automata.
+    - name: SA
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/sa/
+      description: Computing simulations over labelled transition systems and tree automata.
+    - name: Gaston
+      url: https://www.fit.vut.cz/research/product/511/
+      description: Decision procedure for WS1S using on-the-fly state-space search.
+    - name: dWiNA
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/dWiNA/
+      description: WS1S decision procedure based on non-deterministic automata.
+    - name: Sloth
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/sloth/
+      description: Decision procedure for string constraints.
+    - name: Trau
+      url: https://github.com/diepbp/Trau
+      description: Decision procedure for string constraints.
+    - name: SLIDE
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/slide/
+      description: Decision procedure for a fragment of separation logic with inductive predicates.
+    - name: SPEN
+      url: http://www.liafa.univ-paris-diderot.fr/spen/
+      description: Decision procedure for a fragment of separation logic over lists.
+
+- category: Hardware verification
+  tools:
+    - name: Hades
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/hades/
+      description: Detection of pipeline hazards in microprocessors using data-flow analysis, SAT, and parameterised model checking.
+    - name: CDCreloaded
+      url: https://www.fit.vut.cz/research/product/136/
+      description: Formal verification of asynchronous circuits with multiple clock domains.
+    - name: VHDL2CA
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/vhd2ca/
+      description: Translation of parametric VHDL designs into counter automata for verification.
+    - name: Zetav & Verif
+      url: https://www.fit.vutbr.cz/research/groups/verifit/tools/verif/
+      description: Verification of RT-Logic and Modechart specifications.
