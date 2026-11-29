@@ -1,7 +1,8 @@
 # Awards of VeriFIT members, newest first.
 # Sources: the old group pages (fit.vut.cz/research/group/verifit/, verifit.webnode.cz/oceneni/)
 # the FIT award database (https://www.fit.vut.cz/research/awards/<year>/),
-# SMT-COMP results (https://smt-comp.github.io/), and https://ondrik.github.io/cv/.
+# SMT-COMP results (https://smt-comp.github.io/), https://ondrik.github.io/cv/, and the list of
+# Brno Ph.D. Talent holders (https://www.jcmm.cz/projekt/brno_phd_talent/talenti).
 #
 # Fields (all optional except year, type, award):
 #   year        year of the award
@@ -77,6 +78,13 @@
   tools: [Amaya]
   note: Third in LIA (sequential and parallel scoring) and second in NIA (UNSAT scoring), single-query track.
   note_cs: Třetí místo v LIA (sekvenční a paralelní hodnocení) a druhé místo v NIA (hodnocení UNSAT), single-query track.
+
+- year: 2025
+  type: prize
+  award: Brno Ph.D. Talent scholarship
+  award_cs: Stipendium Brno Ph.D. Talent
+  url: https://www.jcmm.cz/projekt/brno_phd_talent/talenti
+  people: D. Chocholatý, M. Hečko
 
 - year: 2024
   type: competition
@@ -157,6 +165,13 @@
   note_cs: Za příspěvek k algoritmům pro komplementaci ω-automatů.
   url: https://www.fit.vut.cz/research/award/302/
 
+- year: 2023
+  type: prize
+  award: Brno Ph.D. Talent scholarship
+  award_cs: Stipendium Brno Ph.D. Talent
+  url: https://www.jcmm.cz/projekt/brno_phd_talent/talenti
+  people: T. Dacík
+
 - year: 2022
   type: prize
   award: Joseph Fourier Award (3rd prize)
@@ -182,6 +197,13 @@
   award_cs: Cena Josefa Hlávky
   people: V. Havlena
   url: https://www.fit.vut.cz/research/award/296/
+
+- year: 2021
+  type: prize
+  award: Brno Ph.D. Talent scholarship
+  award_cs: Stipendium Brno Ph.D. Talent
+  url: https://www.jcmm.cz/projekt/brno_phd_talent/talenti
+  people: R. Andriushchenko, J. Pavela
 
 - year: 2020
   type: competition
@@ -280,8 +302,9 @@
 
 - year: 2017
   type: prize
-  award: Brno PhD Talent scholarship (JCMM)
-  award_cs: Stipendium Brno PhD Talent (JCMM)
+  award: Brno Ph.D. Talent scholarship
+  award_cs: Stipendium Brno Ph.D. Talent
+  url: https://www.jcmm.cz/projekt/brno_phd_talent/talenti
   people: V. Malík, J. Matyáš
 
 - year: 2016
@@ -311,6 +334,13 @@
   tools: [Predator, Forester]
   people: P. Müller, P. Peringer, T. Vojnar (Predator); L. Holík, M. Hruška, O. Lengál, A. Rogalewicz, J. Šimáček, T. Vojnar (Forester)
   medals: { gold: 1, silver: 1 }
+
+- year: 2015
+  type: prize
+  award: Brno Ph.D. Talent scholarship
+  award_cs: Stipendium Brno Ph.D. Talent
+  url: https://www.jcmm.cz/projekt/brno_phd_talent/talenti
+  people: M. Hruška
 
 - year: 2014
   type: competition
