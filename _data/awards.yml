@@ -1,6 +1,7 @@
 # Awards of VeriFIT members, newest first.
 # Sources: the old group pages (fit.vut.cz/research/group/verifit/, verifit.webnode.cz/oceneni/)
-# and the FIT award database (https://www.fit.vut.cz/research/awards/<year>/).
+# the FIT award database (https://www.fit.vut.cz/research/awards/<year>/),
+# SMT-COMP results (https://smt-comp.github.io/), and https://ondrik.github.io/cv/.
 #
 # Fields (all optional except year, type, award):
 #   year        year of the award
@@ -18,6 +19,32 @@
 #   wins        list of competition categories won
 #   note        extra sentence (English);  note_cs: the same in Czech
 
+- year: 2026
+  type: competition
+  award: Winner of the QF_Strings division
+  award_cs: Vítěz divize QF_Strings
+  venue: SMT-COMP 2026
+  url: https://smt-comp.github.io/2026/results/qf_strings-single-query/
+  tools: [Z3-Noodler]
+  wins: [QF_Strings, QF_S, QF_SLIA]
+  note: Won the division (single-query track) under all scoring schemes, as well as the QF_S and QF_SLIA logics.
+  note_cs: Vítězství v divizi (single-query track) ve všech způsobech hodnocení a také v logikách QF_S a QF_SLIA.
+
+- year: 2026
+  type: competition
+  award: Overall winner of the Largest Contribution ranking
+  award_cs: Celkový vítěz žebříčku Largest Contribution
+  venue: SMT-COMP 2026
+  url: https://smt-comp.github.io/2026/results/largest-contribution-single-query/
+  tools: [Amaya]
+  wins: [Largest Contribution, LIA (SAT)]
+  note: >-
+    Largest contribution to the state of the art across all divisions (single-query track,
+    sequential and parallel scoring), and winner of the LIA logic under the SAT scoring scheme.
+  note_cs: >-
+    Největší přínos ke stavu poznání napříč všemi divizemi (single-query track, sekvenční
+    a paralelní hodnocení) a vítězství v logice LIA v hodnocení SAT.
+
 - year: 2025
   type: paper
   award: Best Student Paper Award
@@ -27,15 +54,51 @@
   people: F. Macák, R. Andriushchenko, M. Češka, et al.
   url: https://www.fit.vut.cz/research/award/326/
 
+- year: 2025
+  type: competition
+  award: First two places in the QF_Strings division
+  award_cs: První dvě místa v divizi QF_Strings
+  venue: SMT-COMP 2025
+  url: https://smt-comp.github.io/2025/results/qf_strings-single-query/
+  tools: [Z3-Noodler]
+  note: >-
+    Z3-Noodler and Z3-Noodler-Mocha, a solver derived from it, took the first two places in the
+    division (single-query track) under all scoring schemes, as well as in the QF_S and QF_SLIA logics.
+  note_cs: >-
+    Z3-Noodler a z něj odvozený řešič Z3-Noodler-Mocha obsadily první dvě místa v divizi
+    (single-query track) ve všech způsobech hodnocení a také v logikách QF_S a QF_SLIA.
+
+- year: 2025
+  type: competition
+  award: Placings in the LIA and NIA logics
+  award_cs: Umístění v logikách LIA a NIA
+  venue: SMT-COMP 2025
+  url: https://smt-comp.github.io/2025/results/lia-single-query/
+  tools: [Amaya]
+  note: Third in LIA (sequential and parallel scoring) and second in NIA (UNSAT scoring), single-query track.
+  note_cs: Třetí místo v LIA (sekvenční a paralelní hodnocení) a druhé místo v NIA (hodnocení UNSAT), single-query track.
+
 - year: 2024
   type: competition
-  award: Winner of the string division
-  award_cs: Vítěz divize řetězců
+  award: Winner of the QF_Strings division
+  award_cs: Vítěz divize QF_Strings
   venue: SMT-COMP 2024
-  url: https://smt-comp.github.io/2024/results/qf_strings-single-query
+  url: https://smt-comp.github.io/2024/results/qf_strings-single-query/
   tools: [Z3-Noodler]
-  note: Z3-Noodler won the QF_Strings division (single-query track) in all categories.
-  note_cs: Z3-Noodler zvítězil v divizi QF_Strings (single-query track) ve všech kategoriích.
+  wins: [QF_Strings, QF_S, QF_SLIA]
+  note: Won the division (single-query track) under all scoring schemes, as well as the QF_S and QF_SLIA logics.
+  note_cs: Vítězství v divizi (single-query track) ve všech způsobech hodnocení a také v logikách QF_S a QF_SLIA.
+
+- year: 2024
+  type: competition
+  award: Winner of the NIA logic (24-second scoring)
+  award_cs: Vítěz logiky NIA (hodnocení 24 s)
+  venue: SMT-COMP 2024
+  url: https://smt-comp.github.io/2024/results/nia-single-query/
+  tools: [Amaya]
+  wins: [NIA (24 s)]
+  note: Also second under the sequential, parallel and UNSAT scoring schemes and third under the SAT scheme (single-query track).
+  note_cs: Navíc druhé místo v sekvenčním, paralelním a UNSAT hodnocení a třetí místo v SAT hodnocení (single-query track).
 
 - year: 2024
   type: competition
@@ -52,6 +115,7 @@
   award: Distinguished Paper Award
   venue: OOPSLA'23
   paper: Solving String Constraints with Lengths by Stabilization
+  doi: https://doi.org/10.1145/3622872
   people: Y.-F. Chen, D. Chocholatý, V. Havlena, L. Holík, O. Lengál, J. Síč
   url: https://www.fit.vut.cz/research/award/307/
 
@@ -60,7 +124,10 @@
   award: Distinguished Paper Award
   venue: PLDI'23
   paper: An Automata-Based Framework for Verification and Bug Hunting in Quantum Circuits
+  doi: https://doi.org/10.1145/3591270
   people: Y.-F. Chen, K.-M. Chung, O. Lengál, J.-A. Lin, W.-L. Tsai, D.-D. Yen
+  note: The paper was also selected as a CACM Research Highlight.
+  note_cs: Článek byl také vybrán jako CACM Research Highlight.
   url: https://www.fit.vut.cz/research/award/304/
 
 - year: 2023

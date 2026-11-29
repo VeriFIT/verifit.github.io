@@ -91,8 +91,12 @@
       description_cs: Rozhodovací procedura pro WS1S založená na nedeterministických automatech.
     - name: Z3-Noodler
       url: https://github.com/VeriFIT/z3-noodler
-      description: SMT solver for string constraints based on finite automata, built on top of Z3. Winner of the string division of SMT-COMP 2024.
-      description_cs: SMT řešič řetězcových omezení založený na konečných automatech, postavený nad Z3. Vítěz divize řetězců v SMT-COMP 2024.
+      description: SMT solver for string constraints based on finite automata, built on top of Z3. Winner of the string division of SMT-COMP 2024, 2025 and 2026.
+      description_cs: SMT řešič řetězcových omezení založený na konečných automatech, postavený nad Z3. Vítěz divize řetězců v SMT-COMP 2024, 2025 a 2026.
+    - name: Amaya
+      url: https://github.com/MichalHe/amaya
+      description: Automata-based SMT solver for linear integer arithmetic. Overall winner of the Largest Contribution ranking of SMT-COMP 2026.
+      description_cs: SMT řešič pro lineární celočíselnou aritmetiku založený na automatech. Celkový vítěz žebříčku Largest Contribution v SMT-COMP 2026.
     - name: Sloth
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/sloth/
       description: Decision procedure for string constraints.
