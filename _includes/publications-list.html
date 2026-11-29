@@ -1,0 +1,66 @@
+{% comment %}
+  Publications from _bibliography/verifit.bib (jekyll-scholar, LNCS style),
+  grouped by year, with a search box and a type filter.
+{% endcomment %}
+{% assign t = site.data.i18n[page.lang].pubs %}
+<div class="pub-tools" hidden>
+  <input type="search" class="pub-search" placeholder="{{ t.search }}" aria-label="{{ t.search }}">
+  <div class="award-filters pub-filters" role="group" aria-label="{{ t.filter_label }}">
+    <button type="button" data-filter="all" aria-pressed="true">{{ t.all }}</button>
+    {% for ty in t.types %}<button type="button" data-filter="{{ ty[0] }}" aria-pressed="false">{{ ty[1] }}</button>{% endfor %}
+  </div>
+  <p class="pub-count" aria-live="polite" data-label="{{ t.count }}"></p>
+</div>
+
+<div class="publications">
+{% bibliography %}
+</div>
+
+<p class="pub-source">{{ t.source }}</p>
+
+<script>
+  // Search and type filter. Without JavaScript all publications are shown.
+  (function () {
+    var tools = document.querySelector('.pub-tools');
+    var items = Array.prototype.slice.call(document.querySelectorAll('.publications li'));
+    if (!tools || !items.length) return;
+    var search = tools.querySelector('.pub-search');
+    var buttons = tools.querySelectorAll('[data-filter]');
+    var count = tools.querySelector('.pub-count');
+    var kind = { article: 'journal', inproceedings: 'conference' };
+    var fold = function (s) { return s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase(); };
+    items.forEach(function (li) {
+      var pub = li.querySelector('.pub');
+      li.dataset.kind = kind[pub && pub.dataset.type] || 'other';
+      li.dataset.text = fold(li.querySelector('.pub-ref').textContent);
+    });
+    var filter = 'all';
+    function apply() {
+      var words = fold(search.value).split(/\s+/).filter(Boolean);
+      var shown = 0;
+      items.forEach(function (li) {
+        var ok = (filter === 'all' || li.dataset.kind === filter) &&
+                 words.every(function (w) { return li.dataset.text.indexOf(w) >= 0; });
+        li.hidden = !ok;
+        if (ok) shown++;
+      });
+      document.querySelectorAll('.publications h2.bibliography').forEach(function (h) {
+        var list = h.nextElementSibling;
+        var empty = !list || !list.querySelector('li:not([hidden])');
+        h.hidden = empty;
+        if (list) list.hidden = empty;
+      });
+      count.textContent = shown + ' ' + count.dataset.label;
+    }
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        filter = b.dataset.filter;
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); });
+        apply();
+      });
+    });
+    search.addEventListener('input', apply);
+    tools.hidden = false;
+    apply();
+  })();
+</script>

@@ -1,0 +1,128 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Springer LNCS bibliography style, following LaTeX's splncs04.bst.
+  Based on the Zotero style "Springer - Lecture Notes in Computer Science"
+  (CC BY-SA 3.0, by Ammar Memari and Mikko Ronkko), changed to print the
+  series and volume of proceedings ("LNCS, vol. 14000, pp. 1-20"), journal
+  issues, bold journal volumes, and name lists without "and" as splncs04
+  does. Bibliography numbers are left out (the site groups entries by year).
+-->
+<style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" demote-non-dropping-particle="sort-only" default-locale="en-US">
+  <info>
+    <title>Springer LNCS (splncs04) for verifit.github.io</title>
+    <id>https://verifit.github.io/lncs.csl</id>
+    <category citation-format="numeric"/>
+    <category field="engineering"/>
+    <updated>2026-11-30T00:00:00+00:00</updated>
+    <rights license="http://creativecommons.org/licenses/by-sa/3.0/">This work is licensed under a Creative Commons Attribution-ShareAlike 3.0 License</rights>
+  </info>
+  <macro name="author">
+    <names variable="author">
+      <name name-as-sort-order="all" sort-separator=", " initialize-with="." delimiter=", " delimiter-precedes-last="always"/>
+      <substitute>
+        <names variable="editor"/>
+      </substitute>
+    </names>
+  </macro>
+  <macro name="editor">
+    <names variable="editor">
+      <name name-as-sort-order="all" sort-separator=", " initialize-with="." delimiter=", " delimiter-precedes-last="always"/>
+      <label form="short" prefix=" (" suffix=")"/>
+    </names>
+  </macro>
+  <macro name="year">
+    <date variable="issued">
+      <date-part name="year" prefix="(" suffix=")"/>
+    </date>
+  </macro>
+  <macro name="publisher">
+    <group delimiter=", ">
+      <text variable="publisher"/>
+      <text variable="publisher-place"/>
+    </group>
+  </macro>
+  <!-- "Series, vol. 1234, pp. 1-20" -->
+  <macro name="series-volume-pages">
+    <group delimiter=", ">
+      <text variable="collection-title"/>
+      <group delimiter=" ">
+        <text term="volume" form="short"/>
+        <text variable="volume"/>
+      </group>
+      <group delimiter=" ">
+        <label variable="page" form="short"/>
+        <text variable="page"/>
+      </group>
+    </group>
+  </macro>
+  <citation>
+    <layout prefix="[" suffix="]" delimiter=", ">
+      <text variable="citation-number"/>
+    </layout>
+  </citation>
+  <bibliography entry-spacing="0">
+    <layout>
+      <text macro="author" suffix=": "/>
+      <choose>
+        <if type="article-journal article-magazine article-newspaper" match="any">
+          <!-- Title. Journal Vol(Issue), pages (Year) -->
+          <group delimiter=" ">
+            <text variable="title" suffix="."/>
+            <group delimiter=", ">
+              <group delimiter=" ">
+                <text variable="container-title"/>
+                <group>
+                  <text variable="volume" font-weight="bold"/>
+                  <text variable="issue" prefix="(" suffix=")"/>
+                </group>
+              </group>
+              <text variable="page"/>
+            </group>
+            <text macro="year"/>
+          </group>
+        </if>
+        <else-if type="chapter paper-conference entry-encyclopedia" match="any">
+          <!-- Title. In: Editors (eds.) Booktitle. Series, vol. N, pp. a-b. Publisher (Year) -->
+          <group delimiter=" ">
+            <text variable="title" suffix="."/>
+            <group delimiter=" ">
+              <text term="in" text-case="capitalize-first" suffix=":"/>
+              <text macro="editor"/>
+              <group delimiter=". ">
+                <text variable="container-title"/>
+                <text macro="series-volume-pages"/>
+                <text macro="publisher"/>
+              </group>
+            </group>
+            <text macro="year"/>
+          </group>
+        </else-if>
+        <else-if type="thesis">
+          <!-- Title. Ph.D. thesis, School (Year) -->
+          <group delimiter=" ">
+            <text variable="title" suffix="."/>
+            <group delimiter=", ">
+              <text variable="genre"/>
+              <text variable="publisher"/>
+            </group>
+            <text macro="year"/>
+          </group>
+        </else-if>
+        <else>
+          <!-- books, proceedings, reports, ...: Title. Series, vol. N. Publisher (Year) -->
+          <group delimiter=" ">
+            <text variable="title" suffix="."/>
+            <group delimiter=". ">
+              <text variable="container-title"/>
+              <text macro="series-volume-pages"/>
+              <text macro="publisher"/>
+            </group>
+            <text macro="year"/>
+          </group>
+        </else>
+      </choose>
+      <text variable="DOI" prefix=". https://doi.org/"/>
+      <text value="."/>
+    </layout>
+  </bibliography>
+</style>

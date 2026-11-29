@@ -195,3 +195,26 @@ td:first-child { white-space: nowrap; }
 .award-wins { color: var(--muted); }
 .award-people { margin: .3rem 0 0; color: var(--muted); font-size: .9rem; }
 .award-note { margin: .3rem 0 0; font-size: .92rem; }
+
+/* ---------- Publications ---------- */
+.pub-tools { margin: 1rem 0 1.5rem; }
+.pub-tools[hidden] { display: none; }
+.pub-search { width: 100%; font: inherit; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: .55rem .8rem; margin-bottom: .8rem; }
+.pub-search:focus { outline: 2px solid var(--accent); outline-offset: 1px; border-color: transparent; }
+.pub-filters { margin-bottom: .6rem; }
+.pub-count { color: var(--muted); font-size: .9rem; margin: 0; }
+
+.publications h2.bibliography { font-size: 1.5rem; color: var(--muted); margin: 2rem 0 .6rem; }
+.publications h2[hidden], .publications ol[hidden], .publications li[hidden] { display: none; }
+.publications ol.bibliography { list-style: none; padding: 0; margin: 0; }
+.publications ol.bibliography > li { padding: .7rem 0; border-bottom: 1px solid var(--border); }
+.pub-ref { font-size: .97rem; line-height: 1.55; }
+.pub-ref strong { font-weight: 600; }
+.pub-ref a { word-break: break-word; }
+.pub-links { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; margin-top: .3rem; font-size: .82rem; font-weight: 600; text-transform: uppercase; letter-spacing: .04em; }
+.pub-links a { text-decoration: none; }
+.pub-links a:hover { text-decoration: underline; }
+.pub-bibtex summary { cursor: pointer; color: var(--link); }
+.pub-bibtex[open] { flex-basis: 100%; }
+.pub-bibtex pre { text-transform: none; letter-spacing: 0; font-weight: 400; font-size: .8rem; line-height: 1.45; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: .7rem .9rem; overflow-x: auto; margin: .4rem 0 0; }
+.pub-source { color: var(--muted); font-size: .88rem; margin-top: 2rem; }

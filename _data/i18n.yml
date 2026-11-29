@@ -48,6 +48,15 @@ en:
     silver: silver
     bronze: bronze
     wins: Won categories
+  pubs:
+    search: Search by title, author, venue…
+    filter_label: Show
+    all: All
+    types: { journal: Journal articles, conference: Conference papers, other: Other }
+    count: publications
+    source: >-
+      Citations in the LNCS style, generated from BibTeX records from DBLP and
+      the FIT BUT publication database. Names of group members are in bold.
 
 cs:
   tagline: Automatizovaná analýza a verifikace
@@ -96,3 +105,12 @@ cs:
     silver: stříbro
     bronze: bronz
     wins: Vítězství v kategoriích
+  pubs:
+    search: Hledat podle názvu, autora, místa vydání…
+    filter_label: Zobrazit
+    all: Vše
+    types: { journal: Články v časopisech, conference: Konferenční články, other: Ostatní }
+    count: publikací
+    source: >-
+      Citace ve stylu LNCS, vygenerované ze záznamů BibTeX z DBLP a publikační
+      databáze FIT VUT. Jména členů skupiny jsou vyznačena tučně.
