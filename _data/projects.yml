@@ -1,5 +1,6 @@
 # Research projects, newest first.
-# Source: https://www.fit.vut.cz/research/group/verifit/projects/ (EN) and .cs (CZ).
+# Sources: https://www.fit.vut.cz/research/group/verifit/projects/ (EN) and .cs (CZ),
+#          and the project tabs of the FIT personal pages of O. Lengál, L. Holík and M. Češka.
 #
 # Fields: title        English title
 #         title_cs     Czech title (optional; falls back to title)
@@ -20,6 +21,69 @@
   ongoing: true
   url: https://www.fit.vut.cz/research/project/c38202/
 
+- title: Concise Models for Efficient Reasoning
+  funder: GAČR – Standard projects
+  funder_cs: GAČR – Standardní projekty
+  id: 26-22640S
+  from: 2026
+  to: 2028
+  ongoing: true
+  url: https://www.fit.vut.cz/research/project/c37796/
+
+- title: Honeywell – SMT solving of numerical models working with strings
+  title_cs: Honeywell - SMT solving numerických modelů pracujících s řetězci
+  funder: Honeywell (contract research)
+  funder_cs: Honeywell (smluvní výzkum)
+  from: 2026
+  to: 2026
+  url: https://www.fit.vut.cz/research/project/c39173/
+
+- title: "QUAK: Quantum Program Analysis using Automata Toolkit"
+  title_cs: "QUAK: Analýza kvantových programů pomocí automatů"
+  funder: GAČR – Standard projects
+  funder_cs: GAČR – Standardní projekty
+  id: GA25-18318S
+  from: 2025
+  to: 2027
+  ongoing: true
+  url: https://www.fit.vut.cz/research/project/c36515/
+
+- title: String Constraints for Security Analysis
+  title_cs: Řetězcová omezení pro analýzu bezpečnosti
+  funder: GAČR – Standard projects
+  funder_cs: GAČR – Standardní projekty
+  id: GA25-17934S
+  from: 2025
+  to: 2028
+  ongoing: true
+  url: https://www.fit.vut.cz/research/project/c36528/
+
+- title: "VASSAL: Verification and Analysis for Safety and Security of Applications in Life"
+  funder: EU – Horizon Europe
+  id: SEP-210979090
+  from: 2024
+  to: 2027
+  ongoing: true
+  url: https://www.fit.vut.cz/research/project/c35875/
+
+- title: Representing Boolean Functions by a Self-Adaptable Data Structure
+  title_cs: Reprezentace Booleovských funkcí pomocí adaptabilní datové struktury
+  funder: GAČR – Standard projects
+  funder_cs: GAČR – Standardní projekty
+  id: GA23-07565S
+  from: 2023
+  to: 2025
+  url: https://www.fit.vut.cz/research/project/c34216/
+
+- title: "VESCAA: Verifiable and Efficient Synthesis of Agent Controllers"
+  title_cs: "VESCAA: Verifikovatelná a efektivní syntéza kontrolerů"
+  funder: GAČR – Standard projects
+  funder_cs: GAČR – Standardní projekty
+  id: GA23-06963S
+  from: 2023
+  to: 2025
+  url: https://www.fit.vut.cz/research/project/c34209/
+
 - title: Efficient Finite Automata for Automated Reasoning
   title_cs: Efektivní konečné automaty pro automatické usuzování
   funder: MŠMT – ERC CZ
@@ -36,6 +100,23 @@
   to: 2023
   url: https://www.fit.vut.cz/research/project/c31368/
 
+- title: Scalable Techniques for Analysis of Complex Properties of Computer Systems
+  title_cs: Škálovatelné techniky pro analýzu komplexních vlastností počítačových systémů
+  funder: GAČR – Standard projects
+  funder_cs: GAČR – Standardní projekty
+  id: GA20-07487S
+  from: 2020
+  to: 2022
+  url: https://www.fit.vut.cz/research/project/c32592/
+
+- title: "CAQtuS: Computer-Aided Quantitative Synthesis"
+  funder: GAČR – Junior grants
+  funder_cs: GAČR – Juniorské granty
+  id: GJ20-02328Y
+  from: 2020
+  to: 2022
+  url: https://www.fit.vut.cz/research/project/c32593/
+
 - title: Arrowhead Tools for Engineering of Digitalisation Solutions
   title_cs: Nástroje Arrowhead pro inženýrství a řešení digitalizace
   funder: EU – Horizon 2020
@@ -51,6 +132,32 @@
   from: 2019
   to: 2021
   url: https://www.fit.vut.cz/research/project/c29833/
+
+- title: Automata for Decision Procedures and Verification
+  title_cs: Automaty v rozhodovacích procedurách a verifikaci
+  funder: GAČR – Standard projects
+  funder_cs: GAČR – Standardní projekty
+  id: GA19-24397S
+  from: 2019
+  to: 2021
+  url: https://www.fit.vut.cz/research/project/c31134/
+
+- title: Framework of key enabling technologies for safe and autonomous drones´ applications
+  title_cs: Rámec klíčových technologií umožňujících bezpečné a autonomní aplikace dronů
+  funder: EU – Horizon 2020
+  id: 8A19003
+  from: 2019
+  to: 2023
+  url: https://www.fit.vut.cz/research/project/c30250/
+
+- title: Flexible probe for lawful interceptions
+  title_cs: Flexibilní sonda pro realizaci zákonných odposlechů
+  funder: Ministry of the Interior – Security Research Programme
+  funder_cs: MV ČR – Program bezpečnostního výzkumu
+  id: VI20192022143
+  from: 2019
+  to: 2022
+  url: https://www.fit.vut.cz/research/project/c30310/
 
 - title: "AQUAS: Aggregated Quality Assurance for Systems"
   title_cs: "AQUAS: Agregované metody řízení kvality"
@@ -154,6 +261,14 @@
   to: 2013
   url: https://www.fit.vut.cz/research/project/c20585/
 
+- title: Dealing with Complex Data Structures and Concurrency within the Rich Model Toolkit
+  title_cs: Práce se složitými datovými strukturami a paralelismem v prostředí Rich Model Toolkit
+  funder: MŠMT – COST
+  id: OC10009
+  from: 2010
+  to: 2012
+  url: https://www.fit.vut.cz/research/project/c20586/
+
 - title: Development of techniques for automatic verification of programs with dynamic data structures
   title_cs: Rozvoj technik pro automatické verifikace programů s dynamickými datovými strukturami
   funder: GAČR – Postdoctoral grants
@@ -170,6 +285,15 @@
   from: 2009
   to: 2013
   url: https://www.fit.vut.cz/research/project/c20583/
+
+- title: Mathematical and Engineering Approaches to Developing Reliable and Secure Concurrent and Distributed Computer Systems
+  title_cs: Matematické a inženýrské metody pro vývoj spolehlivých a bezpečných paralelních a distribuovaných počítačových systémů
+  funder: GAČR – Doctoral grants
+  funder_cs: GAČR – Doktorské granty
+  id: GD102/09/H042
+  from: 2009
+  to: 2012
+  url: https://www.fit.vut.cz/research/project/c20048/
 
 - title: Advanced Methods for Automatic Verification of Infinite-state Systems
   title_cs: Pokročilé techniky automatické verifikace nekonečně stavových systémů
@@ -306,4 +430,3 @@
   from: 1994
   to: 1996
   url: https://www.fit.vut.cz/research/project/c11109/
-
