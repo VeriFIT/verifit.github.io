@@ -1,4 +1,5 @@
 ---
+ref: awards
 title: Awards
 permalink: /awards/
 ---

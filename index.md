@@ -1,4 +1,5 @@
 ---
+ref: home
 title: About
 hide_title: true
 ---
@@ -33,10 +34,4 @@ compete successfully in [SV-COMP](https://sv-comp.sosy-lab.org/). See
 
 ## News
 
-<ul class="news">
-{% for post in site.posts limit:5 %}
-  <li><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%-d %b %Y" }}</time>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a></li>
-{% endfor %}
-</ul>
-<p><a href="/news/">All news &rarr;</a></p>
+{% include news-list.html limit=5 %}

@@ -1,4 +1,5 @@
 ---
+ref: research
 title: Research
 permalink: /research/
 lead: >-
@@ -47,6 +48,4 @@ circuits with multiple clock domains.
 
 We collaborate with the following institutions and companies:
 
-{% for c in site.data.collaborators %}
-- {% if c.url %}[{{ c.name }}]({{ c.url }}){% else %}{{ c.name }}{% endif %}
-{%- endfor %}
+{% include collaborators-list.html %}

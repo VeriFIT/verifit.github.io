@@ -1,15 +1,18 @@
 # People of VeriFIT.
 # Each group is rendered as one section on the People page.
+# group_cs = Czech name of the group (shown on the Czech page).
 # Fields: name (required), title (optional), url (optional), note (optional)
 # Moving someone to alumni = cut & paste their entry to the "Alumni" group.
 
 - group: Head of the group
+  group_cs: Vedoucí skupiny
   members:
     - name: Tomáš Vojnar
       title: prof. Ing., Ph.D.
       url: https://www.fit.vut.cz/person/2491/
 
 - group: Faculty and researchers
+  group_cs: Akademičtí a vědečtí pracovníci
   members:
     - name: Milan Češka
       title: doc. RNDr., Ph.D.
@@ -61,6 +64,7 @@
       url: https://www.fit.vut.cz/person/158260/
 
 - group: Ph.D. students
+  group_cs: Doktorandi
   members:
     - name: Roman Andriushchenko
       url: https://www.fit.vut.cz/person/178259/
@@ -90,6 +94,7 @@
       url: https://www.fit.vut.cz/person/221664/
 
 - group: Alumni
+  group_cs: Bývalí členové
   members:
     - name: Kamil Dudka
       url: https://www.linkedin.com/in/kdudka

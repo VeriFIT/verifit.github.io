@@ -1,95 +1,127 @@
 # Software developed (or co-developed) by VeriFIT.
 # Each category is one section on the Tools page.
-# Fields: name, url, description, repo (optional, e.g. GitHub link)
+# Fields: name, url, description, description_cs (Czech; falls back to English)
+# category_cs = Czech name of the category
 # NOTE: many URLs point to the old www.fit.vutbr.cz/research/groups/verifit/tools/
 # location -- please check they still work and update them.
 
 - category: Static analysis of programs
+  category_cs: Statická analýza programů
   tools:
     - name: Predator
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/predator/
       description: Shape analysis of programs with dynamic linked data structures based on symbolic memory graphs.
+      description_cs: Analýza tvaru paměti programů s dynamickými seznamovými strukturami založená na symbolických paměťových grafech.
     - name: Forester
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/forester/
       description: Analysis of programs with complex dynamic data structures based on forest (tree) automata.
+      description_cs: Analýza programů se složitými dynamickými datovými strukturami založená na lesních (stromových) automatech.
     - name: 2LS
       url: https://github.com/diffblue/2ls
       description: Static analyser developed with DiffBlue; VeriFIT contributes pointer and non-termination analysis.
+      description_cs: Statický analyzátor vyvíjený s firmou DiffBlue; VeriFIT přispívá analýzou ukazatelů a neterminace.
     - name: CPAlien
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/cpalien/
       description: Symbolic memory graphs within configurable program analysis (CPAchecker).
+      description_cs: Symbolické paměťové grafy v rámci konfigurovatelné analýzy programů (CPAchecker).
     - name: Ranger
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/ranger/
       description: Resource-bound analysis of heap-manipulating programs (based on Forester and Loopus).
+      description_cs: Analýza mezí spotřeby zdrojů programů pracujících s haldou (založená na nástrojích Forester a Loopus).
     - name: Static analyser plugins
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/sa-plugins/
       description: Plugins for Facebook Infer and Frama-C (deadlocks, atomicity of call sequences, complexity).
+      description_cs: Pluginy pro Facebook Infer a Frama-C (uváznutí, atomicita sekvencí volání, složitost).
     - name: Code Listener
       description: Infrastructure for building static analysers on top of GCC.
+      description_cs: Infrastruktura pro tvorbu statických analyzátorů nad překladačem GCC.
     - name: ARTMC
       description: Abstract regular tree model checking of programs with complex pointer data structures.
+      description_cs: Abstraktní regulární stromový model checking programů se složitými ukazatelovými strukturami.
 
 - category: Dynamic analysis and testing
+  category_cs: Dynamická analýza a testování
   tools:
     - name: ANaConDA
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/anaconda/
       description: Framework for dynamic analysis of concurrent C/C++ programs on the binary level.
+      description_cs: Prostředí pro dynamickou analýzu paralelních programů v C/C++ na binární úrovni.
     - name: Perun
       url: https://github.com/tfiedor/perun
       description: Performance version system — dynamic performance analysis and detection of performance regressions.
+      description_cs: Systém pro správu verzí výkonu – dynamická analýza výkonu a detekce výkonnostních regresí.
     - name: SearchBestie
       description: Infrastructure for applying search-based techniques in program testing.
+      description_cs: Infrastruktura pro využití prohledávacích technik při testování programů.
     - name: DA-BMC
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/da-bmc/
       description: Dynamic analysis of concurrent Java programs with replay in Java PathFinder.
+      description_cs: Dynamická analýza paralelních programů v Javě s přehráním běhu v Java PathFinderu.
     - name: Java Race Detector & Healer
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/racedetect/
       description: Run-time detection and automatic healing of data races in Java.
+      description_cs: Detekce a automatická oprava souběhů (data races) v Javě za běhu.
     - name: MUSE
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/muse/
       description: Model checking using symbolic execution.
+      description_cs: Model checking pomocí symbolického vykonávání.
     - name: Benchmarks
       url: https://www.fit.vutbr.cz/research/groups/verifit/benchmarks/
       description: Collection of benchmarks for testing and dynamic analysis of concurrent programs.
+      description_cs: Sada testovacích programů pro testování a dynamickou analýzu paralelních programů.
 
 - category: Automata and decision procedures
+  category_cs: Automaty a rozhodovací procedury
   tools:
     - name: libVATA
       url: https://github.com/ondrik/libvata/
       description: Efficient library for non-deterministic (tree) automata.
+      description_cs: Efektivní knihovna pro nedeterministické (stromové) automaty.
     - name: SA
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/sa/
       description: Computing simulations over labelled transition systems and tree automata.
+      description_cs: Výpočet simulací nad přechodovými systémy a stromovými automaty.
     - name: Gaston
       url: https://www.fit.vut.cz/research/product/511/
       description: Decision procedure for WS1S using on-the-fly state-space search.
+      description_cs: Rozhodovací procedura pro WS1S využívající prohledávání stavového prostoru za běhu.
     - name: dWiNA
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/dWiNA/
       description: WS1S decision procedure based on non-deterministic automata.
+      description_cs: Rozhodovací procedura pro WS1S založená na nedeterministických automatech.
     - name: Sloth
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/sloth/
       description: Decision procedure for string constraints.
+      description_cs: Rozhodovací procedura pro řetězcová omezení.
     - name: Trau
       url: https://github.com/diepbp/Trau
       description: Decision procedure for string constraints.
+      description_cs: Rozhodovací procedura pro řetězcová omezení.
     - name: SLIDE
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/slide/
       description: Decision procedure for a fragment of separation logic with inductive predicates.
+      description_cs: Rozhodovací procedura pro fragment separační logiky s induktivními predikáty.
     - name: SPEN
       url: http://www.liafa.univ-paris-diderot.fr/spen/
       description: Decision procedure for a fragment of separation logic over lists.
+      description_cs: Rozhodovací procedura pro fragment separační logiky nad seznamy.
 
 - category: Hardware verification
+  category_cs: Verifikace hardwaru
   tools:
     - name: Hades
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/hades/
       description: Detection of pipeline hazards in microprocessors using data-flow analysis, SAT, and parameterised model checking.
+      description_cs: Detekce hazardů v procesorech s řetězeným zpracováním pomocí analýzy toku dat, SAT a parametrizovaného model checkingu.
     - name: CDCreloaded
       url: https://www.fit.vut.cz/research/product/136/
       description: Formal verification of asynchronous circuits with multiple clock domains.
+      description_cs: Formální verifikace asynchronních obvodů s více hodinovými doménami.
     - name: VHDL2CA
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/vhd2ca/
       description: Translation of parametric VHDL designs into counter automata for verification.
+      description_cs: Překlad parametrických návrhů ve VHDL na čítačové automaty pro verifikaci.
     - name: Zetav & Verif
       url: https://www.fit.vutbr.cz/research/groups/verifit/tools/verif/
       description: Verification of RT-Logic and Modechart specifications.
+      description_cs: Verifikace specifikací v RT-Logic a Modechart.
