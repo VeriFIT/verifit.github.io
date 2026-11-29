@@ -1,4 +1,5 @@
 ---
+ref: tools
 title: Tools
 permalink: /tools/
 lead: >-
@@ -7,15 +8,4 @@ lead: >-
 ---
 
 <!-- The list of tools is in _data/tools.yml. Edit that file, not this one. -->
-
-{% for c in site.data.tools %}
-<h2>{{ c.category }}</h2>
-<div class="grid">
-  {% for t in c.tools %}
-  <div class="card">
-    <h3>{% if t.url %}<a href="{{ t.url }}">{{ t.name }}</a>{% else %}{{ t.name }}{% endif %}</h3>
-    <p>{{ t.description }}</p>
-  </div>
-  {% endfor %}
-</div>
-{% endfor %}
+{% include tools-list.html %}

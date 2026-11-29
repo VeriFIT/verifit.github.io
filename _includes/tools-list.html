@@ -1,0 +1,13 @@
+{% capture ckey %}category_{{ page.lang }}{% endcapture %}
+{% capture dkey %}description_{{ page.lang }}{% endcapture %}
+{% for c in site.data.tools %}
+<h2>{{ c[ckey] | default: c.category }}</h2>
+<div class="grid">
+  {% for t in c.tools %}
+  <div class="card">
+    <h3>{% if t.url %}<a href="{{ t.url }}">{{ t.name }}</a>{% else %}{{ t.name }}{% endif %}</h3>
+    <p>{{ t[dkey] | default: t.description }}</p>
+  </div>
+  {% endfor %}
+</div>
+{% endfor %}

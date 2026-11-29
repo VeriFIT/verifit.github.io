@@ -1,0 +1,35 @@
+{% assign t = site.data.i18n[page.lang] %}
+{% capture tkey %}title_{{ page.lang }}{% endcapture %}
+{% assign ongoing = site.data.projects | where: "ongoing", true %}
+{% assign past = site.data.projects | where_exp: "p", "p.ongoing != true" %}
+
+{% if ongoing.size > 0 %}
+<h2>{{ t.ongoing_projects }}</h2>
+<div class="grid">
+{% for p in ongoing %}
+  <div class="card">
+    <span class="tag">{{ p.from }}{% if p.to != p.from %}–{{ p.to }}{% endif %}</span>
+    <h3><a href="{{ p.url }}">{{ p[tkey] | default: p.title }}</a></h3>
+    <p>{{ p.funder }}{% if p.id %} · {{ p.id }}{% endif %}</p>
+  </div>
+{% endfor %}
+</div>
+{% endif %}
+
+<h2>{{ t.past_projects }}</h2>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>{{ t.years }}</th><th>{{ t.project }}</th><th>{{ t.funder }}</th></tr></thead>
+  <tbody>
+  {% for p in past %}
+    <tr>
+      <td>{{ p.from }}{% if p.to != p.from %}–{{ p.to }}{% endif %}</td>
+      <td><a href="{{ p.url }}">{{ p[tkey] | default: p.title }}</a></td>
+      <td>{{ p.funder }}{% if p.id %}<br><small>{{ p.id }}</small>{% endif %}</td>
+    </tr>
+  {% endfor %}
+  </tbody>
+</table>
+</div>
+
+<p><a href="{{ t.fit_projects_url }}">{{ t.older_projects }}</a></p>

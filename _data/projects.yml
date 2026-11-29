@@ -1,5 +1,6 @@
 # Research projects. Newest first.
-# Fields: title, funder, id, from, to (years), url, ongoing (true/false)
+# Fields: title, title_cs (optional Czech title; falls back to title),
+#         funder, id, from, to (years), url, ongoing (true/false)
 # Projects with "ongoing: true" are shown in a separate section at the top.
 
 - title: Advancing Automated Verification of Low-Level Programs through Separation Logic and Bi-Abduction

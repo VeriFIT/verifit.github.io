@@ -1,4 +1,5 @@
 ---
+ref: publications
 title: Publications
 permalink: /publications/
 ---

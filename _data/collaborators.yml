@@ -1,10 +1,11 @@
-# Collaborating institutions. Fields: name, url (optional)
+# Collaborating institutions. Fields: name, name_cs (optional Czech name), url (optional)
 
 - name: Department of Information Technology, Uppsala University, Sweden
   url: https://www.it.uu.se/
 - name: Microsoft Research Redmond, USA
 - name: Institute of Information Science, Academia Sinica, Taiwan
 - name: Department of Computer Science, University of Oxford, UK
+  name_cs: Department of Computer Science, University of Oxford, Velká Británie
 - name: Software Modeling and Verification Group, RWTH Aachen, Germany
 - name: Institute of Theoretical Computer Science, TU Braunschweig, Germany
 - name: VERIMAG, Université Grenoble Alpes / CNRS, France
@@ -14,7 +15,9 @@
 - name: IRIF, Université Paris Cité / CNRS, France
 - name: School of Informatics, University of Edinburgh, UK
 - name: D3S, Faculty of Mathematics and Physics, Charles University, Prague
+  name_cs: D3S, Matematicko-fyzikální fakulta Univerzity Karlovy, Praha
 - name: Faculty of Informatics, Masaryk University, Brno
+  name_cs: Fakulta informatiky Masarykovy univerzity, Brno
   url: https://www.fi.muni.cz/
 - name: Red Hat Czech
 - name: Honeywell Aerospace, Brno

@@ -1,0 +1,62 @@
+# Interface texts in both languages (menu, footer, headings generated from data).
+# Page content itself lives in the *.md files (English in the root, Czech in cs/).
+
+en:
+  tagline: Automated Analysis and Verification
+  switch_label: Česky
+  home: /
+  nav:
+    - { title: About, url: / }
+    - { title: Research, url: /research/ }
+    - { title: People, url: /people/ }
+    - { title: Tools, url: /tools/ }
+    - { title: Projects, url: /projects/ }
+    - { title: Publications, url: /publications/ }
+    - { title: Awards, url: /awards/ }
+    - { title: Join us, url: /join/ }
+  address: >-
+    Faculty of Information Technology, Brno University of Technology<br>
+    Božetěchova 2, 612 00 Brno, Czech Republic
+  fit_page: FIT group page
+  fit_page_url: https://www.fit.vut.cz/research/group/verifit/
+  news_url: /news/
+  all_news: All news
+  date_format: "%-d %b %Y"
+  ongoing_projects: Ongoing projects
+  past_projects: Past projects
+  years: Years
+  project: Project
+  funder: Funder
+  older_projects: Older projects are listed on the FIT group page.
+  fit_projects_url: https://www.fit.vut.cz/research/group/verifit/projects/
+  menu: Menu
+
+cs:
+  tagline: Automatizovaná analýza a verifikace
+  switch_label: English
+  home: /cs/
+  nav:
+    - { title: O nás, url: /cs/ }
+    - { title: Výzkum, url: /cs/vyzkum/ }
+    - { title: Lidé, url: /cs/lide/ }
+    - { title: Nástroje, url: /cs/nastroje/ }
+    - { title: Projekty, url: /cs/projekty/ }
+    - { title: Publikace, url: /cs/publikace/ }
+    - { title: Ocenění, url: /cs/oceneni/ }
+    - { title: Přidejte se, url: /cs/pridejte-se/ }
+  address: >-
+    Fakulta informačních technologií, Vysoké učení technické v Brně<br>
+    Božetěchova 2, 612 00 Brno
+  fit_page: Stránka skupiny na FIT
+  fit_page_url: https://www.fit.vut.cz/research/group/verifit/.cs
+  news_url: /cs/novinky/
+  all_news: Všechny novinky
+  date_format: "%-d. %-m. %Y"
+  ongoing_projects: Probíhající projekty
+  past_projects: Ukončené projekty
+  years: Roky
+  project: Projekt
+  funder: Poskytovatel
+  older_projects: Starší projekty najdete na stránce skupiny na FIT.
+  fit_projects_url: https://www.fit.vut.cz/research/group/verifit/projects/.cs
+  menu: Menu

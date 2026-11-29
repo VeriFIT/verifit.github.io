@@ -1,13 +1,14 @@
+{% assign t = site.data.i18n[page.lang] %}
 <footer class="site-footer">
   <div class="container footer-inner">
     <div>
       <strong>VeriFIT</strong><br>
-      {{ site.address }}
+      {{ t.address }}
     </div>
     <div class="footer-links">
       <a href="mailto:{{ site.email }}">{{ site.email }}</a><br>
       <a href="https://github.com/{{ site.github }}">GitHub</a> ·
-      <a href="https://www.fit.vut.cz/research/group/verifit/">FIT group page</a> ·
+      <a href="{{ t.fit_page_url }}">{{ t.fit_page }}</a> ·
       <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
     </div>
   </div>

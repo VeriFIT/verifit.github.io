@@ -1,0 +1,7 @@
+{% capture nkey %}name_{{ page.lang }}{% endcapture %}
+<ul>
+{% for c in site.data.collaborators %}
+  {% assign name = c[nkey] | default: c.name %}
+  <li>{% if c.url %}<a href="{{ c.url }}">{{ name }}</a>{% else %}{{ name }}{% endif %}</li>
+{% endfor %}
+</ul>

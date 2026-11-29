@@ -1,21 +1,30 @@
+{% assign t = site.data.i18n[page.lang] %}
+{% if page.lang == 'cs' %}{% assign other_lang = 'en' %}{% else %}{% assign other_lang = 'cs' %}{% endif %}
+{% assign translation = nil %}
+{% if page.ref %}
+  {% assign candidates = site.pages | concat: site.posts | where: "ref", page.ref %}
+  {% for c in candidates %}{% if c.lang == other_lang %}{% assign translation = c %}{% endif %}{% endfor %}
+{% endif %}
+{% if translation %}{% assign switch_url = translation.url %}{% else %}{% assign switch_url = site.data.i18n[other_lang].home %}{% endif %}
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="{{ '/' | relative_url }}">
+    <a class="brand" href="{{ t.home | relative_url }}">
       <span class="brand-name">Veri<span>FIT</span></span>
-      <span class="brand-tag">{{ site.tagline }}</span>
+      <span class="brand-tag">{{ t.tagline }}</span>
     </a>
-    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
-    <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">Menu</label>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="{{ t.menu }}">
+    <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">{{ t.menu }}</label>
     <nav class="site-nav">
-      {% for item in site.nav %}
+      {% for item in t.nav %}
         {% assign active = false %}
-        {% if item.url == '/' %}
-          {% if page.url == '/' %}{% assign active = true %}{% endif %}
+        {% if forloop.first %}
+          {% if page.url == item.url %}{% assign active = true %}{% endif %}
         {% elsif page.url contains item.url %}
           {% assign active = true %}
         {% endif %}
         <a href="{{ item.url | relative_url }}"{% if active %} class="active" aria-current="page"{% endif %}>{{ item.title }}</a>
       {% endfor %}
+      <a class="lang-switch" href="{{ switch_url | relative_url }}" hreflang="{{ other_lang }}" lang="{{ other_lang }}">{{ t.switch_label }}</a>
     </nav>
   </div>
 </header>

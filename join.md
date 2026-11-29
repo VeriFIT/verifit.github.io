@@ -1,4 +1,5 @@
 ---
+ref: join
 title: Join us
 permalink: /join/
 lead: >-

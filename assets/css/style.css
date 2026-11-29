@@ -100,3 +100,8 @@ td:first-child { white-space: nowrap; }
 .news li { display: flex; gap: 1rem; padding: .5rem 0; border-bottom: 1px solid var(--border); }
 .news time { flex: 0 0 7.5rem; color: var(--muted); font-size: .9rem; padding-top: .1rem; }
 @media (max-width: 760px) { .news li { flex-direction: column; gap: 0; } .news time { flex: none; } }
+
+/* Language switch */
+.site-nav a.lang-switch { color: var(--muted); font-weight: 600; font-size: .85rem; border: 1px solid var(--border); border-radius: 4px; padding: .15rem .55rem; align-self: center; }
+.site-nav a.lang-switch:hover { color: var(--accent); border-color: var(--accent); }
+@media (max-width: 760px) { .site-nav a.lang-switch { align-self: flex-start; margin-top: .6rem; } }
