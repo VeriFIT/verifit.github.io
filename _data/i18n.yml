@@ -30,6 +30,10 @@ en:
   older_projects: Older projects are listed on the FIT group page.
   fit_projects_url: https://www.fit.vut.cz/research/group/verifit/projects/
   menu: Menu
+  theme:
+    system: "Theme: system (click for light)"
+    light: "Theme: light (click for dark)"
+    dark: "Theme: dark (click for system)"
 
 cs:
   tagline: Automatizovaná analýza a verifikace
@@ -60,3 +64,7 @@ cs:
   older_projects: Starší projekty najdete na stránce skupiny na FIT.
   fit_projects_url: https://www.fit.vut.cz/research/group/verifit/projects/.cs
   menu: Menu
+  theme:
+    system: "Vzhled: podle systému (kliknutím světlý)"
+    light: "Vzhled: světlý (kliknutím tmavý)"
+    dark: "Vzhled: tmavý (kliknutím podle systému)"

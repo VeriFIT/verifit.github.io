@@ -9,9 +9,12 @@
   --link: #1f4e8c;
   --serif: "Source Serif 4", Georgia, serif;
   --sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light dark;
 }
+/* Dark theme: follows the system unless the visitor picked light/dark
+   with the switcher (stored as data-theme on <html>). */
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --bg: #14161c;
     --surface: #1c1f27;
     --text: #e6e6ea;
@@ -20,8 +23,21 @@
     --accent: #ef6b5f;
     --accent-soft: #3a2220;
     --link: #8fb4ef;
+    color-scheme: dark;
   }
 }
+:root[data-theme="dark"] {
+    --bg: #14161c;
+    --surface: #1c1f27;
+    --text: #e6e6ea;
+    --muted: #a0a5b3;
+    --border: #2d313c;
+    --accent: #ef6b5f;
+    --accent-soft: #3a2220;
+    --link: #8fb4ef;
+    color-scheme: dark;
+}
+:root[data-theme="light"] { color-scheme: light; }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -55,8 +71,21 @@ img { max-width: 100%; height: auto; }
 .site-nav { display: flex; flex-wrap: wrap; gap: .2rem .9rem; }
 .site-nav a { color: var(--text); text-decoration: none; font-size: .95rem; font-weight: 500; padding: .2rem 0; border-bottom: 2px solid transparent; }
 .site-nav a:hover, .site-nav a.active { color: var(--accent); border-bottom-color: var(--accent); }
+.site-nav { order: 2; }
+.header-tools { order: 3; display: flex; align-items: center; gap: .5rem; }
 .nav-toggle, .nav-toggle-label { display: none; }
+
+/* Theme switcher */
+.theme-toggle { display: inline-flex; align-items: center; justify-content: center; width: 2rem; height: 2rem; padding: 0; background: none; color: var(--muted); border: 1px solid var(--border); border-radius: 4px; cursor: pointer; }
+.theme-toggle[hidden] { display: none; }
+.theme-toggle:hover { color: var(--accent); border-color: var(--accent); }
+.theme-toggle svg { width: 1.1rem; height: 1.1rem; display: none; }
+.theme-toggle[data-mode="system"] .i-system,
+.theme-toggle[data-mode="light"] .i-light,
+.theme-toggle[data-mode="dark"] .i-dark { display: block; }
 @media (max-width: 760px) {
+  .header-tools { order: 1; }
+  .site-nav { order: 3; }
   .nav-toggle-label { display: block; cursor: pointer; font-weight: 600; font-size: .9rem; border: 1px solid var(--border); padding: .25rem .7rem; border-radius: 4px; }
   .site-nav { display: none; width: 100%; flex-direction: column; gap: 0; }
   .site-nav a { padding: .5rem 0; border-bottom: 1px solid var(--border); }

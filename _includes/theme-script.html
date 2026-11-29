@@ -1,0 +1,25 @@
+<script>
+  // Theme switcher: system -> light -> dark -> system. Choice is kept in localStorage.
+  (function () {
+    var btn = document.querySelector('.theme-toggle');
+    if (!btn) return;
+    var root = document.documentElement;
+    var order = ['system', 'light', 'dark'];
+    function show(mode) {
+      btn.dataset.mode = mode;
+      var label = btn.getAttribute('data-label-' + mode);
+      btn.setAttribute('aria-label', label);
+      btn.title = label;
+    }
+    show(root.dataset.theme || 'system');
+    btn.hidden = false;
+    btn.addEventListener('click', function () {
+      var next = order[(order.indexOf(btn.dataset.mode) + 1) % order.length];
+      if (next === 'system') delete root.dataset.theme; else root.dataset.theme = next;
+      try {
+        if (next === 'system') localStorage.removeItem('theme'); else localStorage.setItem('theme', next);
+      } catch (e) {}
+      show(next);
+    });
+  })();
+</script>
