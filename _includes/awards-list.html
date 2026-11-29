@@ -1,0 +1,96 @@
+{% comment %}
+  Renders _data/awards.yml: summary numbers, type filter, and a timeline by year.
+{% endcomment %}
+{% assign t = site.data.i18n[page.lang] %}
+{% assign a = t.awards %}
+{% capture award_key %}award_{{ page.lang }}{% endcapture %}
+{% capture note_key %}note_{{ page.lang }}{% endcapture %}
+{% capture paper_key %}paper_{{ page.lang }}{% endcapture %}
+
+{% assign n_papers = 0 %}{% assign n_medals = 0 %}{% assign n_gold = 0 %}
+{% for x in site.data.awards %}
+  {% if x.type == 'paper' %}{% assign n_papers = n_papers | plus: 1 %}{% endif %}
+  {% if x.medals %}
+    {% assign n_gold = n_gold | plus: x.medals.gold %}
+    {% assign n_medals = n_medals | plus: x.medals.gold | plus: x.medals.silver | plus: x.medals.bronze %}
+  {% endif %}
+{% endfor %}
+{% assign first_year = site.data.awards | map: "year" | sort | first %}
+{% assign medal_kinds = "gold,silver,bronze" | split: "," %}
+
+<div class="stats">
+  <div class="stat"><span class="stat-num">{{ n_papers }}</span><span class="stat-label">{{ a.stat_papers }}</span></div>
+  <div class="stat"><span class="stat-num">{{ n_medals }}</span><span class="stat-label">{{ a.stat_medals }}<span class="stat-sub"><span class="medal-dot" aria-hidden="true"></span>{{ n_gold }} {{ a.stat_gold }}</span></span></div>
+  <div class="stat"><span class="stat-num">{{ site.data.awards.size }}</span><span class="stat-label">{{ a.stat_total }}</span></div>
+  <div class="stat"><span class="stat-num">{{ first_year }}</span><span class="stat-label">{{ a.stat_since }}</span></div>
+</div>
+
+<div class="award-filters" role="group" aria-label="{{ a.filter_label }}" hidden>
+  <button type="button" data-filter="all" aria-pressed="true">{{ a.all }}</button>
+  {% for ty in a.types %}<button type="button" data-filter="{{ ty[0] }}" aria-pressed="false" class="f-{{ ty[0] }}">{{ ty[1] }}</button>{% endfor %}
+</div>
+
+<div class="awards">
+{% assign by_year = site.data.awards | group_by: "year" %}
+{% for g in by_year %}
+  <section class="award-year">
+    <h2 class="award-year-label">{{ g.name }}</h2>
+    <div class="award-items">
+    {% for x in g.items %}
+      {% assign award = x[award_key] | default: x.award %}
+      {% assign paper = x[paper_key] | default: x.paper %}
+      {% assign note = x[note_key] | default: x.note %}
+      <article class="award award--{{ x.type }}" data-type="{{ x.type }}">
+        <div class="award-meta">
+          <span class="award-type">{{ a.type_one[x.type] }}</span>
+          {% if x.venue %}<span class="award-venue">{{ x.venue }}</span>{% endif %}
+        </div>
+        <h3 class="award-title">{% if x.url %}<a href="{{ x.url }}">{{ award }}</a>{% else %}{{ award }}{% endif %}</h3>
+        {% if paper %}
+          <p class="award-subject">{% if x.doi %}<a href="{{ x.doi }}">{{ paper }}</a>{% else %}{{ paper }}{% endif %}</p>
+        {% elsif x.tools %}
+          <p class="award-subject">
+          {%- for name in x.tools -%}
+            {%- assign turl = nil -%}
+            {%- for c in site.data.tools -%}{%- for tt in c.tools -%}{%- if tt.name == name -%}{%- assign turl = tt.url -%}{%- endif -%}{%- endfor -%}{%- endfor -%}
+            {%- if turl -%}<a href="{{ turl }}">{{ name }}</a>{%- else -%}{{ name }}{%- endif -%}
+            {%- unless forloop.last %} · {% endunless -%}
+          {%- endfor -%}
+          </p>
+        {% endif %}
+        {% if x.medals or x.wins %}
+          <p class="award-medals">
+            {% for m in medal_kinds %}{% if x.medals[m] %}<span class="medal medal--{{ m }}"><span class="medal-dot" aria-hidden="true"></span>{{ x.medals[m] }}× {{ a[m] }}</span>{% endif %}{% endfor %}
+            {% if x.wins %}<span class="award-wins">{{ a.wins }}: {{ x.wins | join: ", " }}</span>{% endif %}
+          </p>
+        {% endif %}
+        {% if x.people %}<p class="award-people">{{ x.people }}</p>{% endif %}
+        {% if note %}<p class="award-note">{{ note }}</p>{% endif %}
+      </article>
+    {% endfor %}
+    </div>
+  </section>
+{% endfor %}
+</div>
+
+<script>
+  // Filter awards by type. Without JavaScript all awards are shown and the buttons stay hidden.
+  (function () {
+    var bar = document.querySelector('.award-filters');
+    if (!bar) return;
+    var buttons = bar.querySelectorAll('button');
+    bar.hidden = false;
+    bar.addEventListener('click', function (e) {
+      var btn = e.target.closest('button');
+      if (!btn) return;
+      var f = btn.dataset.filter;
+      buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b === btn)); });
+      document.querySelectorAll('.award').forEach(function (el) {
+        el.hidden = !(f === 'all' || el.dataset.type === f);
+      });
+      document.querySelectorAll('.award-year').forEach(function (sec) {
+        sec.hidden = !sec.querySelector('.award:not([hidden])');
+      });
+    });
+  })();
+</script>

@@ -134,3 +134,64 @@ td:first-child { white-space: nowrap; }
 .site-nav a.lang-switch { color: var(--muted); font-weight: 600; font-size: .85rem; border: 1px solid var(--border); border-radius: 4px; padding: .15rem .55rem; align-self: center; }
 .site-nav a.lang-switch:hover { color: var(--accent); border-color: var(--accent); }
 @media (max-width: 760px) { .site-nav a.lang-switch { align-self: flex-start; margin-top: .6rem; } }
+
+/* ---------- Awards ---------- */
+:root {
+  --c-paper: #1f5fa8;
+  --c-competition: #b7791f;
+  --c-thesis: #2f855a;
+  --c-prize: #7b4fa8;
+  --gold: #d4a514;
+  --silver: #a3aab3;
+  --bronze: #b8733d;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) { --c-paper: #7fb0ef; --c-competition: #e3b25c; --c-thesis: #6fcf97; --c-prize: #c39be8; }
+}
+:root[data-theme="dark"] { --c-paper: #7fb0ef; --c-competition: #e3b25c; --c-thesis: #6fcf97; --c-prize: #c39be8; }
+
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; margin: 1.5rem 0 2rem; }
+.stat { background: var(--surface); border: 1px solid var(--border); border-radius: 6px; padding: 1rem 1.1rem; }
+.stat-num { display: block; font-family: var(--serif); font-size: 2.2rem; font-weight: 600; line-height: 1.1; color: var(--accent); }
+.stat-label { color: var(--muted); font-size: .9rem; }
+.stat-sub { display: flex; align-items: center; gap: .35rem; margin-top: .15rem; font-weight: 600; color: var(--text); }
+.stat-sub .medal-dot { --m: var(--gold); }
+@media (max-width: 760px) { .stats { grid-template-columns: repeat(2, 1fr); } .stat-num { font-size: 1.8rem; } }
+
+.award-filters { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+.award-filters[hidden] { display: none; }
+.award-filters button { font: inherit; font-size: .88rem; font-weight: 500; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: 999px; padding: .3rem .9rem; cursor: pointer; }
+.award-filters button:hover { border-color: var(--accent); }
+.award-filters button[aria-pressed="true"] { background: var(--text); color: var(--bg); border-color: var(--text); }
+
+.award-year { display: grid; grid-template-columns: 5.5rem 1fr; gap: 1.5rem; padding: 1.25rem 0; border-top: 1px solid var(--border); }
+.award-year[hidden] { display: none; }
+.award-year-label { margin: 0; padding: 0; border: 0; font-size: 1.7rem; color: var(--muted); position: sticky; top: 1rem; align-self: start; }
+.award-items { display: grid; gap: .9rem; }
+@media (max-width: 760px) {
+  .award-year { grid-template-columns: 1fr; gap: .6rem; }
+  .award-year-label { position: static; font-size: 1.4rem; }
+}
+
+.award { --c: var(--muted); background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--c); border-radius: 6px; padding: .9rem 1.1rem; }
+.award[hidden] { display: none; }
+.award--paper { --c: var(--c-paper); }
+.award--competition { --c: var(--c-competition); }
+.award--thesis { --c: var(--c-thesis); }
+.award--prize { --c: var(--c-prize); }
+.award-meta { display: flex; flex-wrap: wrap; gap: .3rem .8rem; align-items: baseline; font-size: .78rem; text-transform: uppercase; letter-spacing: .06em; font-weight: 600; }
+.award-type { color: var(--c); }
+.award-venue { color: var(--muted); }
+.award-title { margin: .25rem 0 .2rem; font-size: 1.12rem; }
+.award-title a { color: inherit; text-decoration-color: var(--border); }
+.award-title a:hover { color: var(--accent); }
+.award-subject { margin: .1rem 0; font-family: var(--serif); font-style: italic; font-size: 1.02rem; }
+.award-medals { display: flex; flex-wrap: wrap; gap: .4rem .8rem; align-items: center; margin: .45rem 0 .2rem; font-size: .88rem; }
+.medal { display: inline-flex; align-items: center; gap: .35rem; font-weight: 600; }
+.medal-dot { width: .8rem; height: .8rem; border-radius: 50%; background: var(--m); box-shadow: inset 0 -2px 0 rgba(0,0,0,.18); }
+.medal--gold { --m: var(--gold); }
+.medal--silver { --m: var(--silver); }
+.medal--bronze { --m: var(--bronze); }
+.award-wins { color: var(--muted); }
+.award-people { margin: .3rem 0 0; color: var(--muted); font-size: .9rem; }
+.award-note { margin: .3rem 0 0; font-size: .92rem; }

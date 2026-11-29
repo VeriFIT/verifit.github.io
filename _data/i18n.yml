@@ -34,6 +34,20 @@ en:
     system: "Theme: system (click for light)"
     light: "Theme: light (click for dark)"
     dark: "Theme: dark (click for system)"
+  awards:
+    stat_papers: paper awards
+    stat_medals: competition medals
+    stat_gold: gold
+    stat_total: awards in total
+    stat_since: since
+    filter_label: Show
+    all: All
+    types: { paper: Papers, competition: Competitions, thesis: Theses, prize: Personal prizes }
+    type_one: { paper: Paper award, competition: Competition, thesis: Thesis, prize: Personal prize }
+    gold: gold
+    silver: silver
+    bronze: bronze
+    wins: Won categories
 
 cs:
   tagline: Automatizovaná analýza a verifikace
@@ -68,3 +82,17 @@ cs:
     system: "Vzhled: podle systému (kliknutím světlý)"
     light: "Vzhled: světlý (kliknutím tmavý)"
     dark: "Vzhled: tmavý (kliknutím podle systému)"
+  awards:
+    stat_papers: ocenění článků
+    stat_medals: medailí ze soutěží
+    stat_gold: zlatých
+    stat_total: ocenění celkem
+    stat_since: od roku
+    filter_label: Zobrazit
+    all: Vše
+    types: { paper: Články, competition: Soutěže, thesis: Závěrečné práce, prize: Osobní ocenění }
+    type_one: { paper: Ocenění článku, competition: Soutěž, thesis: Závěrečná práce, prize: Osobní ocenění }
+    gold: zlato
+    silver: stříbro
+    bronze: bronz
+    wins: Vítězství v kategoriích
