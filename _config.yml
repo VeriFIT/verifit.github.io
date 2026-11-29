@@ -14,11 +14,29 @@ github: VeriFIT
 
 # Menu, footer address and other interface texts: see _data/i18n.yml
 
-# Only plugins whitelisted by GitHub Pages
+# The site is built by .github/workflows/pages.yml (Jekyll 4), not by the
+# classic GitHub Pages builder, so plugins are not limited to the whitelist.
 plugins:
   - jekyll-feed
   - jekyll-seo-tag
   - jekyll-sitemap
+  - jekyll-scholar
+
+# Publications: _bibliography/verifit.bib, rendered in the LNCS style.
+scholar:
+  style: _bibliography/lncs.csl   # splncs04-like, see the comment in the file
+  locale: en
+  source: ./_bibliography
+  bibliography: verifit.bib
+  sort_by: year,month
+  order: descending
+  group_by: year
+  group_order: descending
+  bibliography_group_tag: h2
+  bibliography_list_tag: ol
+  bibliography_item_tag: li
+  bibliography_template: bib-entry
+  bibtex_skip_fields: [abstract, month_numeric, timestamp, bibsource, biburl]
 
 markdown: kramdown
 
@@ -37,3 +55,4 @@ exclude:
   - Gemfile
   - Gemfile.lock
   - vendor
+  - scripts

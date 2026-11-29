@@ -1,0 +1,58 @@
+# Weekly: looks for new publications in the FIT publication database, takes
+# their BibTeX records from DBLP, and opens a pull request adding them to
+# _bibliography/verifit.bib. Can also be started by hand (Actions -> Run workflow).
+#
+# Requires Settings -> Actions -> General -> "Allow GitHub Actions to create
+# and approve pull requests".
+name: Sync publications
+
+on:
+  schedule:
+    - cron: '23 4 * * 1'   # Mondays 04:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Skip if a previous sync pull request is still open
+        id: open
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh pr list --state open --search "head:publications/sync-" --json number --jq length)
+          echo "count=$n" >> "$GITHUB_OUTPUT"
+          [ "$n" = 0 ] || echo "::notice::A sync pull request is still open; merge or close it first."
+
+      - name: Fetch new publications
+        if: steps.open.outputs.count == '0'
+        run: node scripts/sync-bib.mjs > "$RUNNER_TEMP/added.txt"
+
+      - name: Open pull request
+        if: steps.open.outputs.count == '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet; then echo "No new publications."; exit 0; fi
+          n=$(cat "$RUNNER_TEMP/added.txt")
+          branch="publications/sync-$(date -u +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git switch -c "$branch"
+          git add _bibliography/verifit.bib
+          git commit -m "Add $n new publications from FIT/DBLP"
+          git push -u origin "$branch"
+          gh pr create --base master --head "$branch" \
+            --title "Add $n new publications" \
+            --body "New publications found in the [FIT publication database](https://www.fit.vut.cz/research/group/verifit/publication-results/), with BibTeX records from DBLP (keys \`DBLP:...\`) or, if not in DBLP, from FIT (keys \`FIT:...\`).
+
+          Please check the entries, fix them in this pull request if needed, and merge."

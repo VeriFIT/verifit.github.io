@@ -1,0 +1,22 @@
+{%- comment -%}
+  One publication in the bibliography (used by jekyll-scholar, see _config.yml).
+  `reference` is the citation formatted in the LNCS style; group members
+  (everyone in _data/people.yml) are printed in bold.
+{%- endcomment -%}
+{%- assign ref = reference -%}
+{%- for g in site.data.people -%}{%- for p in g.members -%}
+  {%- assign parts = p.name | split: " " -%}
+  {%- capture short -%}{{ parts | last }}, {{ parts.first | slice: 0 }}.{%- endcapture -%}
+  {%- capture bold -%}<strong>{{ short }}</strong>{%- endcapture -%}
+  {%- assign ref = ref | replace: short, bold -%}
+{%- endfor -%}{%- endfor -%}
+<div class="pub" data-type="{{ entry.type }}">
+  <div class="pub-ref">{{ ref }}</div>
+  <div class="pub-links">
+    {%- if entry.doi %}<a href="https://doi.org/{{ entry.doi }}">DOI</a>{% endif -%}
+    {%- if entry.pdf %}<a href="{{ entry.pdf }}">PDF</a>{% endif -%}
+    {%- if entry.key contains "DBLP:" %}<a href="https://dblp.org/rec/{{ entry.key | remove_first: 'DBLP:' }}">DBLP</a>{% endif -%}
+    {%- if entry.fit %}{% assign fitid = entry.fit | split: "," | first | strip %}<a href="https://www.fit.vut.cz/research/result/{{ fitid }}/">FIT</a>{% endif %}
+    <details class="pub-bibtex"><summary>BibTeX</summary><pre>{{ entry.bibtex | xml_escape }}</pre></details>
+  </div>
+</div>

@@ -4,9 +4,9 @@ title: Publikace
 permalink: /cs/publikace/
 ---
 
-Úplný seznam našich publikací je veden v publikační databázi FIT:
-
-- [Publikace skupiny VeriFIT na FIT VUT](https://www.fit.vut.cz/research/group/verifit/publications/.cs)
-
-Publikace jednotlivých členů najdete také na jejich osobních stránkách
-(viz [Lidé](/cs/lide/)) a v databázi [DBLP](https://dblp.org/).
+<!--
+Publikace pocházejí ze souboru _bibliography/verifit.bib (BibTeX, většinou z DBLP).
+Nové přibývají přes týdenní pull request (.github/workflows/sync-publications.yml);
+záznamy lze také přidávat nebo opravovat ručně přímo v souboru .bib.
+-->
+{% include publications-list.html %}
