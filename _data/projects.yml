@@ -1,6 +1,7 @@
 # Research projects, newest first.
 # Sources: https://www.fit.vut.cz/research/group/verifit/projects/ (EN) and .cs (CZ),
-#          and the project tabs of the FIT personal pages of O. Lengál, L. Holík and M. Češka.
+#          and the project tabs of the FIT personal pages of O. Lengál, L. Holík, M. Češka,
+#          A. Smrčka and A. Rogalewicz.
 #
 # Fields: title        English title
 #         title_cs     Czech title (optional; falls back to title)
@@ -38,6 +39,16 @@
   to: 2026
   url: https://www.fit.vut.cz/research/project/c39173/
 
+- title: Advanced AI tools for secure remote control of autonomous vehicles
+  title_cs: Pokročilé AI nástroje pro bezpečnou vzdálenou kontrolu autonomních vozidel
+  funder: MPO – TWIS programme
+  funder_cs: MPO – Program TWIS
+  id: FY02010212
+  from: 2026
+  to: 2027
+  ongoing: true
+  url: https://www.fit.vut.cz/research/project/c38363/
+
 - title: "QUAK: Quantum Program Analysis using Automata Toolkit"
   title_cs: "QUAK: Analýza kvantových programů pomocí automatů"
   funder: GAČR – Standard projects
@@ -57,6 +68,14 @@
   to: 2028
   ongoing: true
   url: https://www.fit.vut.cz/research/project/c36528/
+
+- title: "NexTArc - Next Generation Open Innovations in Trustworthy Embedded AI Architectures for Smart Cities, Mobility and Logistics"
+  title_cs: NexTArc - Otevřené inovace nové generace pro udržitelné městské a průmyslové prostory
+  funder: MŠMT – Chips Joint Undertaking
+  from: 2025
+  to: 2028
+  ongoing: true
+  url: https://www.fit.vut.cz/research/project/c36605/
 
 - title: "VASSAL: Verification and Analysis for Safety and Security of Applications in Life"
   funder: EU – Horizon Europe
@@ -83,6 +102,15 @@
   from: 2023
   to: 2025
   url: https://www.fit.vut.cz/research/project/c34209/
+
+- title: Security and Monitoring of Distributed Manufacturing Execution Systems
+  title_cs: Zabezpečení a dohled distribuovaných výrobních informačních systémů
+  funder: TAČR – National Centres of Competence
+  funder_cs: TAČR – Národní centra kompetence
+  id: TN01000077/12
+  from: 2021
+  to: 2022
+  url: https://www.fit.vut.cz/research/project/c33092/
 
 - title: Efficient Finite Automata for Automated Reasoning
   title_cs: Efektivní konečné automaty pro automatické usuzování
@@ -158,6 +186,14 @@
   from: 2019
   to: 2022
   url: https://www.fit.vut.cz/research/project/c30310/
+
+- title: KYPO4Industry
+  funder: TAČR – National Centres of Competence
+  funder_cs: TAČR – Národní centra kompetence
+  id: TN01000077/06
+  from: 2019
+  to: 2020
+  url: https://www.fit.vut.cz/research/project/c31164/
 
 - title: "AQUAS: Aggregated Quality Assurance for Systems"
   title_cs: "AQUAS: Agregované metody řízení kvality"
@@ -235,6 +271,15 @@
   from: 2013
   to: 2015
   url: https://www.fit.vut.cz/research/project/c23942/
+
+- title: HoliDes - Holistic Human Factors and System Design of Adaptive Cooperative Human-Machine Systems
+  title_cs: HoliDes - Holistické lidské faktory a návrh systémů adaptivního rozhraní člověka s počítačem
+  funder: MŠMT – Joint Technology Initiatives
+  funder_cs: MŠMT – Společné technologické iniciativy
+  id: 7H13004
+  from: 2013
+  to: 2016
+  url: https://www.fit.vut.cz/research/project/c23562/
 
 - title: "Transactional Memories: Foundations, Algorithms, Tools, and Applications (Euro-TM)"
   title_cs: "Transakční paměti: teoretické základy, algoritmy, nástroje a aplikace (Euro-TM)"
